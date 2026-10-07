@@ -48,4 +48,14 @@
 | **6** | Base Stability/Attachment Method | Weighted<br><img width="137" height="134" alt="weighted" src="https://github.com/user-attachments/assets/804e3081-3cec-4a0f-baad-fa8dea7a4c28" /> | Clamp<br><img width="137" height="134" alt="clamp" src="https://github.com/user-attachments/assets/fef6f3b5-546d-462b-a77a-7c70cf90fff6" /> | Tripod<br><img width="137" height="118" alt="tripod" src="https://github.com/user-attachments/assets/5a4a60b0-4aa2-435b-a1fb-3227395b4034" /> | Suction<br><img width="121" height="118" alt="suction" src="https://github.com/user-attachments/assets/c3c672bd-5b79-4f2c-bc0f-da86d38109f6" /> | Suction<br><img width="121" height="118" alt="suction" src="https://github.com/user-attachments/assets/824829f6-a05c-4d33-8533-7d01695ceb16" /> |
 
 ## Activity 4: Function Tree
-<img width="828" height="412" alt="flowchat" src="https://github.com/user-attachments/assets/f09b12da-8837-40a8-a676-6c651c161156" />
+
+
+## Design 1
+
+## Design 2
+
+## Design 3
+
+## Design 4
+
+## Design 5

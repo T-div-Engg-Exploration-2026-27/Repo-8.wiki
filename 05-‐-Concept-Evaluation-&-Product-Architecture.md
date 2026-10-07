@@ -74,3 +74,11 @@
 | | **PORTABILITY** | 0 | Offers the exact same compact travel footprint as the DATUM. |
 | | **RANGE** | 0 | Ultrasonic sensing coverage equals DATUM PIR performance. |
 | | **STABILITY** | 0 | Features the exact same suction cup mounting stability as DATUM. |
+
+## Selected Design
+
+## Product Architecture
+
+## Function Clustering
+
+## Interaction Between Subsystems

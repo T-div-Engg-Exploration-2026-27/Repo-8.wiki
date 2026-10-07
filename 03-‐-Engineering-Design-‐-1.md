@@ -27,13 +27,21 @@ A lighting-product manufacturer requires a compact smart lamp with controlled me
 
 ---
 
+## BASIC SURVEY AND REQUIREMENTS
+
+## INDETIFYING CLIENT'S OBJECTIVES
+
 ## Problem Definition
 
 **PD-1 (OBJECTIVES):**  
 The smart desk lamp project aims to modernize conventional workspace lighting by delivering adaptive, energy-efficient, convenient, and reliable illumination. The primary objective is to automate lighting control based on real-time environmental conditions, reducing manual operations and saving energy.
 
+**IDENTIFYING CONSTRAINTS
+
 **PD-2 (OBJECTIVES & CONSTRAINTS):**  
 Additional objectives include incorporating a directional mechanical mechanism for precise light positioning, ensuring portability, and integrating backup power for grid outages. Operational constraints mandate using safe low-voltage DC power, maintaining low component costs, and requiring minimal maintenance.
+
+**ESTABLISHING FUNCTIONS
 
 **PD-3 (OBJECTIVES, CONSTRAINTS & FUNCTIONS):**  
 Key functional requirements include PIR sensors for motion-based ON/OFF control and an LDR for dynamic ambient brightness adjustment. Constraints require a lightweight, compact footprint suitable for standard desks, ensuring long-term operational reliability alongside built-in battery power.

@@ -27,7 +27,40 @@ A lighting-product manufacturer requires a compact smart lamp with controlled me
 
 ---
 
-## BASIC SURVEY AND REQUIREMENTS
+## Basic Survey
+
+1. **Unattended Operation:**
+   People often forget to switch OFF the lamp.
+
+2. **Inconvenient Control:**
+   Manual switching is inconvenient, especially at night.
+
+3. **Occupancy Wasted Energy:**
+   Lamps may remain ON when nobody is present.
+
+4. **Excess Power Consumption:**
+   Unnecessary power consumption increases electricity usage.
+
+5. **Safety & Usability:**
+   Users need a lamp that is easy to operate and safe.
+
+6. **Automated Efficiency:**
+   A motion-based automatic lamp can improve convenience and save energy.
+
+## Requirements 
+
+* **Automatic Motion Control:** Automatic ON/OFF using a motion sensor.
+* **Efficient Lighting:** LED light for low power consumption.
+* **Microcontroller Unit:** Arduino/ESP32 as the controller.
+* **Occupancy Sensing:** PIR motion sensor to detect human movement.
+* **Ambient Light Sensing:** LDR sensor to detect surrounding light, if required.
+* **Power Source:** Battery/power supply for operation.
+* **Manual Override:** Switch/manual control as a backup.
+* **Flexible Positioning:** Adjustable stand to direct the light.
+* **Enclosure & Protection:** Safe enclosure to protect the electronic components.
+* **Form Factor:** Simple and compact design for easy use.
+
+
 
 ## Identifying Client's Objectives
 

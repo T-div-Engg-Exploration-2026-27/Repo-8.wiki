@@ -29,7 +29,37 @@ A lighting-product manufacturer requires a compact smart lamp with controlled me
 
 ## BASIC SURVEY AND REQUIREMENTS
 
-## INDETIFYING CLIENT'S OBJECTIVES
+## Identifying Client's Objectives
+
+1. **Smart & Convenient Lighting Control:**
+   Provide smart and convenient lighting control.
+
+2. **Adjustable Brightness:**
+   Allow users to adjust brightness easily.
+
+3. **Versatile Lighting Modes:**
+   Offer different lighting modes for different needs.
+
+4. **Energy Efficiency:**
+   Reduce unnecessary electricity consumption.
+
+5. **User Comfort & Convenience:**
+   Improve user comfort and convenience.
+
+6. **Modern Aesthetics:**
+   Provide a modern and attractive lamp design.
+
+7. **Intuitive Operation:**
+   Enable easy operation through smart controls.
+
+8. **Safety & Usability:**
+   Create a safe and user-friendly lighting system.
+
+9. **Multi-Environment Adaptability:**
+   Make the lamp suitable for homes, offices, and study spaces.
+
+10. **Affordability:**
+    Provide an affordable and energy-efficient lighting solution.
 
 ## Problem Definition
 

@@ -33,7 +33,7 @@ A lighting-product manufacturer requires a compact smart lamp with controlled me
 
 ## Problem Definition
 
-**PD-1 (OBJECTIVES):**  
+***PD-1 (OBJECTIVES):***
 The smart desk lamp project aims to modernize conventional workspace lighting by delivering adaptive, energy-efficient, convenient, and reliable illumination. The primary objective is to automate lighting control based on real-time environmental conditions, reducing manual operations and saving energy.
 
 ## Identifying Constraints
@@ -53,10 +53,25 @@ The smart desk lamp project aims to modernize conventional workspace lighting by
 5. **Attachment & Placement Dependency:**
    Surface-dependence for attachment methods like clamps and suction bases, limiting placement flexibility.
 
-**PD-2 (OBJECTIVES & CONSTRAINTS):**  
+***PD-2 (OBJECTIVES & CONSTRAINTS):***  
 Additional objectives include incorporating a directional mechanical mechanism for precise light positioning, ensuring portability, and integrating backup power for grid outages. Operational constraints mandate using safe low-voltage DC power, maintaining low component costs, and requiring minimal maintenance.
 
-**ESTABLISHING FUNCTIONS
+## Establishing Functions
 
-**PD-3 (OBJECTIVES, CONSTRAINTS & FUNCTIONS):**  
+1. **Illumination Control:**
+   Provides adjustable lighting modes and color spectrums using standard or RGB LEDs.
+
+2. **Automated Motion & Presence Detection:**
+   Senses user proximity or movement via Ultrasonic or PIR sensors to trigger activation.
+
+3. **Power Management & Portability:**
+   Delivers wireless operation using rechargeable Lithium-based battery chemistry integrated with a microcontroller.
+
+4. **Positional & Angle Adjustment:**
+   Enables directional targeting of light using telescopic, counterbalanced, or gooseneck mechanisms.
+
+5. **Surface Securing & Stability:**
+   Holds the assembly firmly in place across various environments using weighted, clamp, tripod, or suction mounts.
+
+***PD-3 (OBJECTIVES, CONSTRAINTS & FUNCTIONS):***  
 Key functional requirements include PIR sensors for motion-based ON/OFF control and an LDR for dynamic ambient brightness adjustment. Constraints require a lightweight, compact footprint suitable for standard desks, ensuring long-term operational reliability alongside built-in battery power.

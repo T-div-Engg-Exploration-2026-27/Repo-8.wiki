@@ -49,6 +49,7 @@
 
 ## Activity 4: Function Tree
 
+<img width="2040" height="1284" alt="smart_lamp_function_flowchart" src="https://github.com/user-attachments/assets/6579ad72-60e6-4cfc-92d9-d3ab40010b1c" />
 
 
 

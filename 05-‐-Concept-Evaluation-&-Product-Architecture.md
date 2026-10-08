@@ -88,6 +88,63 @@
 
 ## Product Architecture
 
+| Part | Function |
+|---|---|
+| PIR sensor | Detects motion of people nearby |
+| ESP8266 | Reads sensor and controls light |
+| RGB LED | Produces light in mixed colours |
+| Gooseneck | Bends to aim the light |
+| Suction base | Grips smooth surface to mount lamp |
+| Battery | Stores energy to power lamp |
+| Voltage regulator | Keeps voltage safe and steady |
+| Charging module | Safely recharges the battery when needed |
+
+
 ## Function Clustering
 
-## Interaction Between Subsystems
+<img width="2580" height="1410" alt="smart_lamp_functional_clustering_flowchart" src="https://github.com/user-attachments/assets/04a482b1-9327-48d2-8ba9-1f4cbe298271" />
+
+## Interaction Between Subsystems : 
+
+ **Subsystem List**
+
+| Sl. No. | Subsystem |
+|---|---|
+| 1 | SENSING UNIT (PIR SENSOR) |
+| 2 | CONTROLLER UNIT (ESP8266) |
+| 3 | LIGHTING UNIT (RGB LED) |
+| 4 | MECHANICAL ADJUSTMENT UNIT (GOOSENECK) |
+
+ **Interaction Details**
+
+## Subsystem 1
+
+| Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4 | Interaction details |
+|---|---|---|---|---|
+| Spatial | YES | YES | YES | The PIR sensor detects motion and sends the signal to the ESP8266 for processing. It triggers the RGB LED through the controller. |
+| Data | YES | NO | NO | |
+| Material | NO | NO | NO | |
+
+## Subsystem 2
+
+| Subsystem 2 | Subsystem 1 | Subsystem 3 | Subsystem 4 | Interaction details |
+|---|---|---|---|---|
+| Spatial | YES | YES | YES | The ESP8266 receives signals from the PIR sensor and carries out the lamp operation. Then it sends signals to the RGB LED to switch it ON/OFF. |
+| Data | YES | YES | NO | |
+| Material | NO | NO | NO | |
+
+## Subsystem 3
+
+| Subsystem 3 | Subsystem 1 | Subsystem 2 | Subsystem 4 | Interaction details |
+|---|---|---|---|---|
+| Spatial | YES | YES | YES | The RGB LED responds to the motion detected by the PIR sensor through signals processed by the ESP8266. It is physically attached to the gooseneck. |
+| Data | NO | YES | NO | |
+| Material | NO | NO | NO | |
+
+## Subsystem 4
+
+| Subsystem 4 | Subsystem 1 | Subsystem 2 | Subsystem 3 | Interaction details |
+|---|---|---|---|---|
+| Spatial | YES | YES | YES | Provides physical support and positioning. Supports the LED and allows directional adjustment. |
+| Data | NO | NO | NO | |
+| Material | NO | NO | YES | |

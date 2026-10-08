@@ -86,6 +86,8 @@
 5. Height/Angle Adjustment Mechanism : Gooseneck
 6. Base Stability/Attachment Method : Suction
 7. Movement Mechanism: Geared Motor Shaft with Continuous Slip-Ring Swivel
+<img width="490" height="512" alt="images" src="https://github.com/user-attachments/assets/56b77264-75a0-449e-949c-3e007237a1c5" />
+
 
 ## Product Architecture
 

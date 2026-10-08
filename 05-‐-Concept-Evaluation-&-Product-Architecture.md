@@ -85,6 +85,7 @@
 4. Illumination : RGB LED
 5. Height/Angle Adjustment Mechanism : Gooseneck
 6. Base Stability/Attachment Method : Suction
+7. Movement Mechanism: Geared Motor Shaft with Continuous Slip-Ring Swivel
 
 ## Product Architecture
 

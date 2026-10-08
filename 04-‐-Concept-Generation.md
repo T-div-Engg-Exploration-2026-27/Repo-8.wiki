@@ -57,6 +57,7 @@
 
 
 ## Design 2
+<img width="1280" height="963" alt="WhatsApp Image 2026-10-07 at 16 20 27" src="https://github.com/user-attachments/assets/dd141773-a328-492e-9464-1ecf2350d375" />
 
 
 ## Design 3
@@ -64,6 +65,8 @@
 
 
 ## Design 4
+<img width="888" height="1281" alt="WhatsApp Image 2026-10-08 at 14 31 32" src="https://github.com/user-attachments/assets/6e0c262b-4f70-4a52-9f61-83c8633df331" />
+
 
 ## Design 5
 <img width="1280" height="963" alt="WhatsApp Image 2026-10-07 at 16 20 33" src="https://github.com/user-attachments/assets/a6abe364-3e15-426d-87a5-cc63b7832898" />

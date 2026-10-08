@@ -77,6 +77,15 @@
 
 ## Selected Design
 
+<img width="888" height="1281" alt="WhatsApp Image 2026-10-08 at 14 31 32" src="https://github.com/user-attachments/assets/0978a791-0f31-4a2a-af0a-ecdd13ee887c" />
+
+1. Motion Sensing : PIR Sensor
+2. Rechargeable Battery : LiFePo4 Battery
+3. Controller : ESP83866
+4. Illumination : RGB LED
+5. Height/Angle Adjustment Mechanism : Gooseneck
+6. Base Stability/Attachment Method : Suction
+
 ## Product Architecture
 
 ## Function Clustering

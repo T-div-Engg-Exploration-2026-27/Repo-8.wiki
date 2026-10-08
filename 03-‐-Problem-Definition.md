@@ -49,16 +49,16 @@ A lighting-product manufacturer requires a compact smart lamp with controlled me
 
 ## Requirements 
 
-* **Automatic Motion Control:** Automatic ON/OFF using a motion sensor.
-* **Efficient Lighting:** LED light for low power consumption.
-* **Microcontroller Unit:** Arduino/ESP32 as the controller.
-* **Occupancy Sensing:** PIR motion sensor to detect human movement.
-* **Ambient Light Sensing:** LDR sensor to detect surrounding light, if required.
-* **Power Source:** Battery/power supply for operation.
-* **Manual Override:** Switch/manual control as a backup.
-* **Flexible Positioning:** Adjustable stand to direct the light.
-* **Enclosure & Protection:** Safe enclosure to protect the electronic components.
-* **Form Factor:** Simple and compact design for easy use.
+* **Automatic Motion Control**
+* **Efficient Lighting**
+* **Microcontroller Unit**
+* **Occupancy Sensing**
+* **Ambient Light Sensing**
+* **Power Source**
+* **Manual Override**
+* **Flexible Positioning**
+* **Enclosure & Protection**
+* **Form Factor**
 
 
 
@@ -94,47 +94,43 @@ A lighting-product manufacturer requires a compact smart lamp with controlled me
 10. **Affordability:**
     Provide an affordable and energy-efficient lighting solution.
 
+
 ## Problem Definition
 
 ***PD-1 (OBJECTIVES):***
-The smart desk lamp project aims to modernize conventional workspace lighting by delivering adaptive, energy-efficient, convenient, and reliable illumination. The primary objective is to automate lighting control based on real-time environmental conditions, reducing manual operations and saving energy.
+The smart desk lamp project aims to modernize conventional workspace lighting by delivering adaptive, energy-efficient, convenient, and reliable illumination. The primary objective is to automate lighting control based on real-time environmental conditions, reducing manual operations and saving energy. Additional objectives include incorporating a directional mechanical mechanism for precise light positioning, ensuring portability, and integrating backup power for grid outages.
 
 ## Identifying Constraints
 
-1. **Power Efficiency & Sensor Overhead:**
-   High power consumption from microcontrollers like the ESP32 and continuous ultrasonic sensing.
+1. Microcontroller draw (>240 mA) and continuous sensing (15–30 mA) reduce battery life by over 35%.
 
-2. **Battery Safety & Thermal Risks:**
-   Increased chemical and thermal safety risks associated with standard Lithium-Ion and Lithium Polymer batteries.
+2. Lithium batteries pose thermal risks above 45°C–60°C, requiring 4.2V overvoltage and 2.8V undervoltage limits.
 
-3. **Manufacturing & Mechanical Cost:**
-   Higher overall manufacturing costs due to complex mechanical components like counterbalanced arms.
+3. Complex counterbalanced arm mechanisms increase per-unit manufacturing costs by 1200 INR to 1800 INR.
 
-4. **Base Surface Stability:**
-   Reduced base stability on non-smooth or textured surfaces when using suction or tripod mounts.
+4. Retention force drops below 15 N on rough surfaces, causing instability above 10°.
 
-5. **Attachment & Placement Dependency:**
-   Surface-dependence for attachment methods like clamps and suction bases, limiting placement flexibility.
+5. Clamps are constrained to 10–45 mm edges, while suction bases require smooth, non-porous surfaces.
 
 ***PD-2 (OBJECTIVES & CONSTRAINTS):***  
-Additional objectives include incorporating a directional mechanical mechanism for precise light positioning, ensuring portability, and integrating backup power for grid outages. Operational constraints mandate using safe low-voltage DC power, maintaining low component costs, and requiring minimal maintenance.
+The smart desk lamp project aims to modernize conventional workspace lighting by delivering adaptive, energy-efficient, convenient, and reliable illumination. The primary objective is to automate lighting control based on real-time environmental conditions, reducing manual operations and saving energy. Additional objectives include incorporating a directional mechanical mechanism for precise light positioning, ensuring portability, and integrating backup power for grid outages. Operational constraints mandate using safe low-voltage DC power, maintaining low component costs, requiring minimal maintenance, ensuring a lightweight and compact footprint suitable for standard desks, ensuring long-term operational reliability, alongside built-in battery power.
 
 ## Establishing Functions
 
 1. **Illumination Control:**
-   Provides adjustable lighting modes and color spectrums using standard or RGB LEDs.
+   Provides adjustable lighting modes and color spectrums.
 
 2. **Automated Motion & Presence Detection:**
-   Senses user proximity or movement via Ultrasonic or PIR sensors to trigger activation.
+   Senses user proximity or movement.
 
 3. **Power Management & Portability:**
-   Delivers wireless operation using rechargeable Lithium-based battery chemistry integrated with a microcontroller.
+   Delivers wireless operation using rechargeable battery.
 
 4. **Positional & Angle Adjustment:**
-   Enables directional targeting of light using telescopic, counterbalanced, or gooseneck mechanisms.
+   Enables directional targeting of light.
 
 5. **Surface Securing & Stability:**
-   Holds the assembly firmly in place across various environments using weighted, clamp, tripod, or suction mounts.
+   Holds the assembly firmly in place across various environments.
 
 ***PD-3 (OBJECTIVES, CONSTRAINTS & FUNCTIONS):***  
-Key functional requirements include PIR sensors for motion-based ON/OFF control and an LDR for dynamic ambient brightness adjustment. Constraints require a lightweight, compact footprint suitable for standard desks, ensuring long-term operational reliability alongside built-in battery power.
+The smart desk lamp project aims to modernize conventional workspace lighting by delivering adaptive, energy-efficient, convenient, and reliable illumination. The primary objective is to automate lighting control based on real-time environmental conditions, reducing manual operations and saving energy. Additional objectives include incorporating a directional mechanical mechanism for precise light positioning, ensuring portability, and integrating backup power for grid outages. Operational constraints mandate using safe low-voltage DC power, maintaining low component costs, requiring minimal maintenance, ensuring a lightweight and compact footprint suitable for standard desks, ensuring long-term operational reliability, alongside built-in battery power. Key functional requirements include PIR sensors for motion-based ON/OFF control and an LDR for dynamic ambient brightness adjustment.

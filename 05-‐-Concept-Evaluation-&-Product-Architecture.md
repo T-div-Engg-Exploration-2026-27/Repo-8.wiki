@@ -81,7 +81,7 @@
 
 1. Motion Sensing : PIR Sensor
 2. Rechargeable Battery : LiFePo4 Battery
-3. Controller : ESP83866
+3. Controller : ESP8266
 4. Illumination : RGB LED
 5. Height/Angle Adjustment Mechanism : Gooseneck
 6. Base Stability/Attachment Method : Suction

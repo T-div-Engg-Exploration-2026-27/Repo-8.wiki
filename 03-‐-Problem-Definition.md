@@ -81,7 +81,8 @@ A lighting-product manufacturer requires a compact smart lamp with controlled me
 ## Problem Definition
 
 ***PD-1 (OBJECTIVES):***
-The smart desk lamp project aims to modernize conventional workspace lighting by delivering adaptive, energy-efficient, convenient, and reliable illumination. The primary objective is to automate lighting control based on real-time environmental conditions, reducing manual operations and saving energy. Additional objectives include incorporating a directional mechanical mechanism for precise light positioning, ensuring portability, and integrating backup power for grid outages.
+
+Design a smart lamp that offers smart control, versatile ambiance, energy efficiency, enhanced comfort, modern aesthetics, user safety, and cost efficiency, seamlessly adapting to diverse environments to deliver an intuitive and superior user experience.
 
 ## Identifying Constraints
 
@@ -96,7 +97,8 @@ The smart desk lamp project aims to modernize conventional workspace lighting by
 5. Fit mounting clamps/suction base within 200 mm.
 
 ***PD-2 (OBJECTIVES & CONSTRAINTS):***  
-The smart desk lamp project aims to modernize conventional workspace lighting by delivering adaptive, energy-efficient, convenient, and reliable illumination. The primary objective is to automate lighting control based on real-time environmental conditions, reducing manual operations and saving energy. Additional objectives include incorporating a directional mechanical mechanism for precise light positioning, ensuring portability, and integrating backup power for grid outages. Operational constraints mandate using safe low-voltage DC power, maintaining low component costs, requiring minimal maintenance, ensuring a lightweight and compact footprint suitable for standard desks, ensuring long-term operational reliability, alongside built-in battery power.
+
+Design a smart lamp that delivers smart control, versatile ambiance, energy efficiency, enhanced comfort, modern aesthetics, user safety, and cost efficiency while limiting microcontroller draw below 240 mA, restricting cell voltage to 2.8–4.2 V, keeping arm mechanism costs under 1800 INR, maintaining base retention force above 15 N, and fitting within 200 mm.
 
 ## Establishing Functions
 
@@ -111,4 +113,5 @@ The smart desk lamp project aims to modernize conventional workspace lighting by
 5. Secure Assembly
 
 ***PD-3 (OBJECTIVES, CONSTRAINTS & FUNCTIONS):***  
-The smart desk lamp project aims to modernize conventional workspace lighting by delivering adaptive, energy-efficient, convenient, and reliable illumination. The primary objective is to automate lighting control based on real-time environmental conditions, reducing manual operations and saving energy. Additional objectives include incorporating a directional mechanical mechanism for precise light positioning, ensuring portability, and integrating backup power for grid outages. Operational constraints mandate using safe low-voltage DC power, maintaining low component costs, requiring minimal maintenance, ensuring a lightweight and compact footprint suitable for standard desks, ensuring long-term operational reliability, alongside built-in battery power. Key functional requirements include PIR sensors for motion-based ON/OFF control and an LDR for dynamic ambient brightness adjustment.
+
+Design a smart lamp that achieves smart control, versatile ambiance, energy efficiency, enhanced comfort, modern aesthetics, user safety, and cost efficiency. To meet these targets, the system must regulate illumination, detect proximity, direct the beam, process signals, and secure the assembly, all while operating under strict limits: keeping MCU draw below 240 mA, cell voltage between 2.8–4.2 V, mechanism cost under 1800 INR, retention force above 15 N, and clamp or base dimensions within 200 mm.

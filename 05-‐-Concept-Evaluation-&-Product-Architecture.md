@@ -116,7 +116,7 @@
 | 1 | SENSING UNIT (PIR SENSOR) |
 | 2 | CONTROLLER UNIT (ESP8266) |
 | 3 | LIGHTING UNIT (RGB LED) |
-| 4 | MECHANICAL ADJUSTMENT UNIT (GOOSENECK) |
+| 4 | MECHANICAL ADJUSTMENT UNIT () |
 
  **Interaction Details**
 
@@ -124,7 +124,7 @@
 
 | Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4 | Interaction details |
 |---|---|---|---|---|
-| Spatial | YES | YES | YES | The PIR sensor detects motion and sends the signal to the ESP8266 for processing. It triggers the RGB LED through the controller. |
+| Spatial | NO | NO | YES | The PIR sensor detects motion and sends the signal to the ESP8266 for processing. It triggers the RGB LED through the controller. |
 | Data | YES | NO | NO | |
 | Material | NO | NO | NO | |
 
@@ -132,7 +132,7 @@
 
 | Subsystem 2 | Subsystem 1 | Subsystem 3 | Subsystem 4 | Interaction details |
 |---|---|---|---|---|
-| Spatial | YES | YES | YES | The ESP8266 receives signals from the PIR sensor and carries out the lamp operation. Then it sends signals to the RGB LED to switch it ON/OFF. |
+| Spatial | NO | NO | NO | The ESP8266 receives signals from the PIR sensor and carries out the lamp operation. Then it sends signals to the RGB LED to switch it ON/OFF. |
 | Data | YES | YES | NO | |
 | Material | NO | NO | NO | |
 
@@ -140,7 +140,7 @@
 
 | Subsystem 3 | Subsystem 1 | Subsystem 2 | Subsystem 4 | Interaction details |
 |---|---|---|---|---|
-| Spatial | YES | YES | YES | The RGB LED responds to the motion detected by the PIR sensor through signals processed by the ESP8266. It is physically attached to the gooseneck. |
+| Spatial | NO | NO | YES | The RGB LED responds to the motion detected by the PIR sensor through signals processed by the ESP8266. It is physically attached to the gooseneck. |
 | Data | NO | YES | NO | |
 | Material | NO | NO | NO | |
 
@@ -148,6 +148,6 @@
 
 | Subsystem 4 | Subsystem 1 | Subsystem 2 | Subsystem 3 | Interaction details |
 |---|---|---|---|---|
-| Spatial | YES | YES | YES | Provides physical support and positioning. Supports the LED and allows directional adjustment. |
+| Spatial | NO | NO | YES | Provides physical support and positioning. Supports the LED and allows directional adjustment. |
 | Data | NO | NO | NO | |
 | Material | NO | NO | YES | |

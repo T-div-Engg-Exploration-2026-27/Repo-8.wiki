@@ -1,20 +1,22 @@
 
 ## Functions Table
 
-| Sr. no. | Functions from User Perspective | Functions from Designer Perspective |
-| :---: | :--- | :--- |
-| **1** | Touch Controls | Motion Tracking |
-| **2** | Desk Coverage | Power Optimization |
-| **3** | Tip Protection | Durable Housing |
-| **4** | Light Portable Body | Microcontroller Bus |
-| **5** | Simple Operation | Smooth Articulation |
-| **6** | Auto Motion-On | Compact Frame |
-| **7** | Auto Power-Off | Light Diffusion |
-| **8** | Mode Control | Signal Filtering |
-| **9** | Rechargeable Battery | Tensioned Joints |
-| **10** | Position and Angle Adjustment | — |
-| **11** | Illumination Range | — |
-| **12** | Portability | — |
+| S.No | Functions from User Perspective | Functions from Designer Perspective |
+|:----:|:--------------------------------|:------------------------------------|
+| 1    | Touch Controls                  | Motion Tracking                     |
+| 2    | Desk Coverage                   | Power Optimization                  |
+| 3    | Tip Protection                  | Durable Housing                     |
+| 4    | Light Portable Body             | Microcontroller Bus                 |
+| 5    | Simple Operation                | Smooth Articulation                 |
+| 6    | Auto Motion-On                  | Compact Frame                       |
+| 7    | Auto Power-Off                  | Light Diffusion                     |
+| 8    | -                               | Signal Filtering                    |
+| 9    | -                               | Tensioned Joints                    |
+| 10   | -                               | Mode Control                        |
+| 11   | -                               | Rechargeable Battery                |
+| 12   | -                               | Position and Angle Adjustment       |
+| 13   | -                               | Illumination Range                  |
+| 14   | -                               | Portability                         |
 
 ## Morphological Chart
 

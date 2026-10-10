@@ -1,5 +1,5 @@
 
-## Activity 1: Functions Table
+## Functions Table
 
 | S.No. | Functions from User Perspective | Functions from Designer Perspective |
 | :---: | :--- | :--- |
@@ -26,7 +26,7 @@
 
 ---
 
-## Activity 2: Morphological Chart
+## Morphological Chart
 
 | Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 | Means 5 |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -37,7 +37,7 @@
 | **5** | **HEIGHT / ANGLE ADJUSTMENT MECHANISM** | <div align="center">**TELESCOPIC**<br><img width="120" alt="telescopic" src="https://github.com/user-attachments/assets/296a2c2a-3beb-4bc9-b4ec-3056d9fa85b2" /></div> | <div align="center">**FRICTION HINGE**<br><img width="120" alt="friction" src="https://github.com/user-attachments/assets/73d3a5c8-d23b-4477-87c4-fb64b804a91c" /></div> | <div align="center">**GOOSENECK**<br><img width="120" alt="gooseneck" src="https://github.com/user-attachments/assets/bd4c5439-f31e-4180-8f37-d1a983b1dff4" /></div> | <div align="center">**COUNTERBALANCED**<br><img width="120" alt="counterbalanced" src="https://github.com/user-attachments/assets/229bd406-534a-427a-bff5-a4c13ed8b2e6" /></div> | <div align="center">**RACK-AND-PINION**<br><img width="120" alt="rack n pinion" src="https://github.com/user-attachments/assets/10a363e8-51a5-41cd-a632-6f01463c29e2" /></div> |
 | **6** | **BASE STABILITY / ATTACHMENT METHOD** | <div align="center">**WEIGHTED**<br><img width="120" alt="weighted" src="https://github.com/user-attachments/assets/a513ba44-275c-4f21-a4ed-62a5f57bae08" /></div> | <div align="center">**CLAMP**<br><img width="120" alt="clamp" src="https://github.com/user-attachments/assets/94122b92-be5b-497b-90d8-4d25268f1392" /></div> | <div align="center">**SUCTION**<br><img width="120" alt="suction" src="https://github.com/user-attachments/assets/3639217a-71c6-4aa0-86dd-293270e559f1" /></div> | <div align="center">**MAGNETIC**<br><img width="120" alt="magnetic" src="https://github.com/user-attachments/assets/c4a2b211-2c5e-4af8-91aa-089574d4f6a8" /></div> | <div align="center">**TRIPOD**<br><img width="120" alt="tripod" src="https://github.com/user-attachments/assets/99ed6b7b-37fa-4f87-b636-3a8e05781221" /></div> |
 
-## Activity 3: Concept Design
+## Concept Design
 | Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5 |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
 | **1** | Motion Sensing | Ultrasonic sensor<br><img width="170" height="130" alt="ultrasonic" src="https://github.com/user-attachments/assets/c36aeef3-2fa4-4791-9a34-e8d294c72bef" /> | PIR sensor<br><img width="157" height="134" alt="pir" src="https://github.com/user-attachments/assets/e2d2da9a-22cd-410f-8200-5c3f7f6bd9bd" /> | PIR sensor<br><img width="157" height="134" alt="pir" src="https://github.com/user-attachments/assets/512a7dda-262a-44d3-885a-f48ddd434b18" /> | PIR sensor<br><img width="157" height="134" alt="pir" src="https://github.com/user-attachments/assets/01519b1f-e918-49d3-8d39-641dad5f2ea2" /> | Ultrasonic sensor<br><img width="170" height="130" alt="ultrasonic" src="https://github.com/user-attachments/assets/9c22d5c6-be9f-4d4b-b95e-163827019cee" /> |
@@ -47,7 +47,7 @@
 | **5** | Height/Angle Adjustment Mechanism | Telescopic<br><img width="157" height="142" alt="telescopic" src="https://github.com/user-attachments/assets/8dc98d75-67e8-4063-9a22-d46474138b2d" /> | Counterbalanced<br><img width="142" height="89" alt="counterbalanced" src="https://github.com/user-attachments/assets/979cc4a5-5229-410f-8a9b-89b417dff967" /> | Gooseneck<br><img width="114" height="118" alt="gooseneck" src="https://github.com/user-attachments/assets/c49f1b1d-11a5-4667-8e9c-b6bf18de42f9" /> | Gooseneck<br><img width="114" height="118" alt="gooseneck" src="https://github.com/user-attachments/assets/288400f2-ce6e-4f7f-8154-d9b93d799547" /> | Gooseneck<br><img width="114" height="118" alt="gooseneck" src="https://github.com/user-attachments/assets/9a7ead20-58c4-4689-8baf-65eb73f70590" /> |
 | **6** | Base Stability/Attachment Method | Weighted<br><img width="137" height="134" alt="weighted" src="https://github.com/user-attachments/assets/804e3081-3cec-4a0f-baad-fa8dea7a4c28" /> | Clamp<br><img width="137" height="134" alt="clamp" src="https://github.com/user-attachments/assets/fef6f3b5-546d-462b-a77a-7c70cf90fff6" /> | Tripod<br><img width="137" height="118" alt="tripod" src="https://github.com/user-attachments/assets/5a4a60b0-4aa2-435b-a1fb-3227395b4034" /> | Suction<br><img width="121" height="118" alt="suction" src="https://github.com/user-attachments/assets/c3c672bd-5b79-4f2c-bc0f-da86d38109f6" /> | Suction<br><img width="121" height="118" alt="suction" src="https://github.com/user-attachments/assets/824829f6-a05c-4d33-8533-7d01695ceb16" /> |
 
-## Activity 4: Function Tree
+## Function Tree
 
 
 

@@ -49,31 +49,18 @@
 
 ## Activity 4: Function Tree
 
-<img width="1280" height="963" alt="smart_lamp_function_flowchart" src="https://github.com/user-attachments/assets/6579ad72-60e6-4cfc-92d9-d3ab40010b1c" />
+
 
 
 
 ## Design 1
-<img width="900" height="1200" alt="WhatsApp Image 2026-10-07 at 16 20 31" src="https://github.com/user-attachments/assets/fe8d25c0-548a-4b38-9ea1-86874bfc0963" />
 
-*Movement Mechanism: Rack and Pinion Linear Motion Drive*
 
 ## Design 2
-<img width="1280" height="963" alt="WhatsApp Image 2026-10-07 at 16 20 27" src="https://github.com/user-attachments/assets/dd141773-a328-492e-9464-1ecf2350d375" />
 
-*Movement Mechanism: Four-Bar Parallel Scissor Linkage with Linear Guide Rail*
 
 ## Design 3
-<img width="964" height="1280" alt="WhatsApp Image 2026-10-07 at 16 20 29" src="https://github.com/user-attachments/assets/c8213db1-cfaf-486c-ac5c-9129ebf99b0f" />
 
-*Movement Mechanism: Motorized N20 Motor & Lead Screw Actuation*
 
 ## Design 4
-<img width="888" height="1281" alt="WhatsApp Image 2026-10-08 at 14 31 32" src="https://github.com/user-attachments/assets/6e0c262b-4f70-4a52-9f61-83c8633df331" />
 
-*Movement Mechanism: Geared Motor Shaft with Continuous Slip-Ring Swivel*
-
-## Design 5
-<img width="1280" height="963" alt="WhatsApp Image 2026-10-07 at 16 20 33" src="https://github.com/user-attachments/assets/a6abe364-3e15-426d-87a5-cc63b7832898" />
-
-*Movement Mechanism: Friction Bolt Clamp with Threaded Locking Knob*

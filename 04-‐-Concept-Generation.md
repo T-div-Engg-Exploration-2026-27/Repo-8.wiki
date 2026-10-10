@@ -1,30 +1,20 @@
 
 ## Functions Table
 
-| S.No. | Functions from User Perspective | Functions from Designer Perspective |
+| Sr. no. | Functions from User Perspective | Functions from Designer Perspective |
 | :---: | :--- | :--- |
-| **1** | **Touch Controls:** Operates directly via physical touch and works offline. | **Local Controllers:** Runs local mechanical control algorithms completely offline. |
-| **2** | **Desk Coverage:** Illuminates full standard desk surfaces up to one meter. | **Motion Detection:** Tracks user movement using onboard motion sensors. |
-| **3** | **Tip Protection:** Base design prevents accidental tipping and falling. | **Sensor Power Logic:** Regulates system power states through motion sensor triggers. |
-| **4** | **Light Portable Body:** Compact frame enables easy transfer between work desks. | **Custom Brightness:** Modulates driver signals for fully customizable illumination levels. |
-| **5** | **Simple Operation:** Simple interface delivers straightforward, daily user control. | **Color Temperature:** Adjusts LED output across warm and cool spectrums. |
-| **6** | **Auto Motion-On:** Turns light ON automatically when user motion appears. | **Power Optimization:** Limits power draw to minimize total electricity usage. |
-| **7** | **Auto Power-Off:** Powers OFF automatically when no motion is detected. | **Durable Housing:** Encases components inside a robust outer shell. |
-| **8** | — | **Smooth Articulation:** Enables fluid movement across all adjustable mechanical joints. |
-| **9** | — | **Base Stability:** Weighs base frame to maintain a low center-of-gravity. |
-| **10** | — | **Thermal Control:** Dissipates LED heat safely to maintain stable temperatures. |
-| **11** | — | **Touch Interface:** Calibrates responsive physical sensors for direct user input. |
-| **12** | — | **Compact Frame:** Uses lightweight materials to ensure portability without flexibility loss. |
-| **13** | — | **Light Diffusion:** Spreads beam evenly over target one-meter desk surfaces. |
-| **14** | — | **Signal Filtering:** Filters sensor noise to stop false motion triggers. |
-| **15** | — | **Battery Integration:** Connects rechargeable batteries with integrated voltage protection circuits. |
-| **16** | — | **Circuit Protection:** Adds safeguard circuits against power surges and shorts. |
-| **17** | — | **Tensioned Joints:** Maintains user positioning angles using adjustable joint friction. |
-| **18** | — | **Microcontroller Bus:** Connects sensors and LEDs to main microcontroller pins. |
-| **19** | — | **Dust Sealing:** Seals mechanical housings against dust and environment wear. |
-| **20** | — | **Design Assembly:** Optimizes layout for simplified manufacturing and rapid assembly. |
-
----
+| **1** | Touch Controls | Motion Tracking |
+| **2** | Desk Coverage | Power Optimization |
+| **3** | Tip Protection | Durable Housing |
+| **4** | Light Portable Body | Microcontroller Bus |
+| **5** | Simple Operation | Smooth Articulation |
+| **6** | Auto Motion-On | Compact Frame |
+| **7** | Auto Power-Off | Light Diffusion |
+| **8** | Mode Control | Signal Filtering |
+| **9** | Rechargeable Battery | Tensioned Joints |
+| **10** | Position and Angle Adjustment | — |
+| **11** | Illumination Range | — |
+| **12** | Portability | — |
 
 ## Morphological Chart
 

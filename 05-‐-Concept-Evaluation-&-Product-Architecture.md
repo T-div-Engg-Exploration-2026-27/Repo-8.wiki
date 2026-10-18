@@ -71,6 +71,8 @@
 
 ## Selected Design
 
+<img width="500" height="800" alt="WhatsApp Image 2026-10-18 at 22 30 46" src="https://github.com/user-attachments/assets/3633aa9f-a111-4698-9085-8abb3bf699ee" />
+<img width="400" height="400" alt="WhatsApp Image 2026-10-18 at 22 31 08" src="https://github.com/user-attachments/assets/cb544ca6-a9d1-4c41-94aa-4d9acd426046" />
 
 1. Motion Sensing : PIR Sensor
 2. Rechargeable Battery : LiFePo4 Battery

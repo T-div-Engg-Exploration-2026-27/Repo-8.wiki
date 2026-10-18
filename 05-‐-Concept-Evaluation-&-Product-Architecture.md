@@ -15,16 +15,16 @@
 ## Pugh Chart
 
 
-| Design Objectives | Weight | Concept 1 | Concept 2 | Concept 3 (Datum) | Concept 4 |
+| Design Objectives | Weight | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Production Cost** | 8 | + | 0 | D | + |
-| **Aesthetics** | 6 | - | + | D | 0 |
-| **Safety** | 7 | + | + | + | D |
-| **Power Efficiency** | 10 | - | 0 | D | - |
-| **Complexity in Usage** | 9 | + | + | D | 0 |
-| **Portability** | 5 | - | 0 | D | 0 |
-| **Range** | 10 | + | D | 0 | + |
-| **Stability** | 4 | + | + | + | D |
+| **Production Cost** | 8 | + | 0 | DATUM | + |
+| **Aesthetics** | 6 | - | + | DATUM | 0 |
+| **Safety** | 7 | + | ++ | DATUM | 0 |
+| **Power Efficiency** | 10 | - - | 0 | DATUM | - - |
+| **Complexity in Usage** | 9 | + | + | DATUM | 0 |
+| **Portability** | 5 | - | 0 | DATUM | 0 |
+| **Range** | 1 | 0 | + | DATUM | 0 |
+| **Stability** | 4 | ++ | + | DATUM | 0 |
 | **Score (+)** | — | 32 | 34 | 0 | 8 |
 | **Score (-)** | — | 31 | 0 | 0 | 20 |
 | **Net Total** | — | 1 | 34 | 0 | -12 |

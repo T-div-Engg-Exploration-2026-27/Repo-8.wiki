@@ -32,48 +32,42 @@
 
 # Justification for Pugh Chart Scores
 
+
 | Design No. | Objective | Score Allocated | Justification for the Score |
 | :---: | :--- | :---: | :--- |
-| **1** | **PRODUCTION COST** | 16 | Uses cheaper basic components like Arduino, a single LED, and a telescopic arm. |
-| | **AESTHETICS** | -12 | Industrial telescopic arm and heavy weighted base look outdated compared to modern setups. |
-| | **SAFETY** | -14 | Standard Li-Ion battery has higher thermal runaway risks than LiFePO4. |
-| | **POWER EFFICIENCY** | -10 | Standard Arduino and continuous ultrasonic sensing draw more idle power. |
-| | **COMPLEXITY IN USAGE** | 9 | Simple plug-and-play operation with basic telescoping adjustments. |
-| | **PORTABILITY** | -10 | Heavy, bulky base makes it inconvenient to carry around. |
-| | **RANGE** | 0 | Directional ultrasonic sensing range matches the DATUM baseline. |
-| | **STABILITY** | 8 | Solid weighted base offers superior tip resistance on flat surfaces. |
-| **2** | **PRODUCTION COST** | -8 | Counterbalanced arm, ESP32, and RGB lighting setup increase manufacturing cost. |
-| | **AESTHETICS** | 0 | Sleek counterbalanced arm and clamp match DATUM visual appeal. |
-| | **SAFETY** | 0 | Shares the same safe LiFePO4 battery chemistry as the DATUM. |
-| | **POWER EFFICIENCY** | 0 | Matches DATUM's low-power PIR motion sensing configuration. |
-| | **COMPLEXITY IN USAGE** | -18 | Clamp securing and counterweight tension balancing are more complex to operate. |
-| | **PORTABILITY** | -5 | Constrained by requiring exposed desk edges or table lips. |
-| | **RANGE** | 1 | ESP32 dual Wi-Fi/Bluetooth capabilities extend wireless range beyond the DATUM. |
-| | **STABILITY** | 4 | Heavy-duty mechanical clamp holds far more securely than a suction mount. |
-| **3** | **PRODUCTION COST** | 8 | Inexpensive tripod base and ESP8266 lower the overall build cost. |
-| | **AESTHETICS** | -6 | Sprawling tripod legs look less clean and compact than suction mounts. |
-| | **SAFETY** | -21 | LiPo battery poses severe puncture and thermal hazard risks. |
-| | **POWER EFFICIENCY** | 0 | Identical low-power PIR and ESP8266 setup as the DATUM. |
-| | **COMPLEXITY IN USAGE** | 0 | Standard gooseneck arm offers equal usability to DATUM. |
-| | **PORTABILITY** | 5 | Foldable tripod and lightweight LiPo make it very easy to travel with. |
-| | **RANGE** | 0 | Sensor and wireless communication range match the DATUM. |
-| | **STABILITY** | -4 | Lightweight tripod with narrow base tips over easily. |
-| **4** | **PRODUCTION COST** | DATUM | Baseline reference design. |
-| | **AESTHETICS** | DATUM | Baseline reference design. |
-| | **SAFETY** | DATUM | Baseline reference design. |
-| | **POWER EFFICIENCY** | DATUM | Baseline reference design. |
-| | **COMPLEXITY IN USAGE** | DATUM | Baseline reference design. |
-| | **PORTABILITY** | DATUM | Baseline reference design. |
-| | **RANGE** | DATUM | Baseline reference design. |
-| | **STABILITY** | DATUM | Baseline reference design. |
-| **5** | **PRODUCTION COST** | 0 | Manufacturing cost is roughly equal to the DATUM baseline. |
-| | **AESTHETICS** | 0 | Uses identical gooseneck arm and suction base form factor. |
-| | **SAFETY** | -14 | Standard Li-Ion battery is chemically less stable than DATUM's LiFePO4. |
-| | **POWER EFFICIENCY** | -10 | Active ultrasonic distance detection uses more continuous power than PIR. |
-| | **COMPLEXITY IN USAGE** | 0 | Matches the gooseneck and suction base ease of operation. |
-| | **PORTABILITY** | 0 | Offers the exact same compact travel footprint as the DATUM. |
-| | **RANGE** | 0 | Ultrasonic sensing coverage equals DATUM PIR performance. |
-| | **STABILITY** | 0 | Features the exact same suction cup mounting stability as DATUM. |
+| **1** | **PRODUCTION COST** | 8 | Uses cheap components like basic telescopic arm. |
+| | **AESTHETICS** | -6 | Rigid telescopic tube provides basic functional aesthetic. |
+| | **SAFETY** | 7 | Lithium-ion battery presents moderate thermal runaway risk. |
+| | **POWER EFFICIENCY** | -20 | Ultrasonic sensor continuously consumes active sensing power. |
+| | **COMPLEXITY IN USAGE** | 9 | Straightforward telescopic adjustment provides simple operation. |
+| | **PORTABILITY** | -5 | Fixed clamp base restricts easy overall device relocation. |
+| | **RANGE** | 0 | Directional ultrasonic sensor offers standard proximity range. |
+| | **STABILITY** | 8 | Heavy mechanical desk clamp delivers excellent base stability. |
+| **2** | **PRODUCTION COST** | 0 | Articulated arm and tripod structure increase cost. |
+| | **AESTHETICS** | 6 | Sleek articulated arm delivers modern visual appeal. |
+| | **SAFETY** | 14 | LiFePO4 battery offers superior high temperature safety. |
+| | **POWER EFFICIENCY** | 0 | Passive PIR sensor minimizes standby power consumption. |
+| | **COMPLEXITY IN USAGE** | 9 | Multi-joint articulated arm allows quick effortless positioning. |
+| | **PORTABILITY** | 0 | Folding tripod base ensures convenient quick transport. |
+| | **RANGE** | 1 | PIR motion sensor provides broad detection area coverage. |
+| | **STABILITY** | 4 | Three-legged tripod base gives reliable standalone balance. |
+| **3** | **PRODUCTION COST** | 0 | DATUM |
+| | **AESTHETICS** | 0 | DATUM |
+| | **SAFETY** | 0 | DATUM |
+| | **POWER EFFICIENCY** | 0 | DATUM |
+| | **COMPLEXITY IN USAGE** | 0 | DATUM |
+| | **PORTABILITY** | 0 | DATUM |
+| | **RANGE** | 0 | DATUM |
+| | **STABILITY** | 0 | DATUM |
+| **4** | **PRODUCTION COST** | 8 | Simple four-bar linkage mechanism lowers manufacturing costs. |
+| | **AESTHETICS** | 0 | Exposed linkage joints present basic industrial appearance. |
+| | **SAFETY** | 0 | Standard Li-ion battery requires moderate safe handling. |
+| | **POWER EFFICIENCY** | -20 | Active ultrasonic motion sensor increases power draw. |
+| | **COMPLEXITY IN USAGE** | 0 | Mechanical linkage moves along single predictable plane. |
+| | **PORTABILITY** | 0 | Compact suction cup mount allows quick detachable travel. |
+| | **RANGE** | 0 | Ultrasonic sensor provides narrow directional detection range. |
+| | **STABILITY** | 0 | Suction cup base offers temporary smooth surface mounting. |
+
 
 ## Selected Design
 
@@ -133,7 +127,7 @@
 
 | Subsystem 2 | Subsystem 1 | Subsystem 3 | Subsystem 4 | Interaction details |
 |---|---|---|---|---|
-| Spatial | NO | NO | NO | The ESP8266 receives signals from the PIR sensor and carries out the lamp operation. Then it sends signals to the RGB LED to switch it ON/OFF. |
+| Spatial | NO | NO | NO | ESP32 receives signals form PIR sensor and carry out the lamp operation. Then it sends signals to RGB LED to switch it ON/OFF. |
 | Data | YES | YES | NO | |
 | Material | NO | NO | NO | |
 
@@ -141,7 +135,7 @@
 
 | Subsystem 3 | Subsystem 1 | Subsystem 2 | Subsystem 4 | Interaction details |
 |---|---|---|---|---|
-| Spatial | NO | NO | YES | The RGB LED responds to the motion detected by the PIR sensor through signals processed by the ESP8266. It is physically attached to the gooseneck. |
+| Spatial | NO | NO | YES | The RGB LED responds to the motion detected by the PIR sensor through signals processed by the ESP32. It is physically attached to the gooseneck. |
 | Data | NO | YES | NO | |
 | Material | NO | NO | NO | |
 
@@ -149,6 +143,6 @@
 
 | Subsystem 4 | Subsystem 1 | Subsystem 2 | Subsystem 3 | Interaction details |
 |---|---|---|---|---|
-| Spatial | NO | NO | YES | Provides physical support and positioning. Supports the LED and allows directional adjustment. |
+| Spatial | NO | NO | YES | Provides physical support and positioning. supports the LED and allows directional and height adjustment. |
 | Data | NO | NO | NO | |
 | Material | NO | NO | YES | |

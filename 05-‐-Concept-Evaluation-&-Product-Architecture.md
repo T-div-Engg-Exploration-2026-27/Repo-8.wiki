@@ -25,9 +25,9 @@
 | **Portability** | 5 | - | 0 | D | 0 |
 | **Range** | 10 | + | D | 0 | + |
 | **Stability** | 4 | + | + | + | D |
-| **Score (+)** | — | 3 | 2 | 3 | 4 |
-| **Score (-)** | — | 3 | 1 | 0 | 0 |
-| **Net Total** | — | 0 | 1 | 3 | 4 |
+| **Score (+)** | — | 32 | 34 | 0 | 8 |
+| **Score (-)** | — | 31 | 0 | 0 | 20 |
+| **Net Total** | — | 1 | 34 | 0 | -12 |
 
 
 # Justification for Pugh Chart Scores

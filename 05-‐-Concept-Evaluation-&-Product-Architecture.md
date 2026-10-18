@@ -15,19 +15,19 @@
 ## Pugh Chart
 
 
-| Design Objectives | Weights | CONCEPT 1 | CONCEPT 2 | CONCEPT 3 | CONCEPT 4 | CONCEPT 5 |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **PRODUCTION COST** | 8 | ➕➕ | - | ➕ | **DATUM** | 0 |
-| **AESTHETICS** | 6 | - - | 0 | - | **DATUM** | 0 |
-| **SAFETY** | 7 | - - | 0 | - - - | **DATUM** | - - |
-| **POWER EFFICIENCY** | 10 | - | 0 | 0 | **DATUM** | - |
-| **COMPLEXITY IN USAGE** | 9 | ➕ | - - | 0 | **DATUM** | 0 |
-| **PORTABILITY** | 5 | - - | - | ➕ | **DATUM** | 0 |
-| **RANGE** | 1 | 0 | ➕ | 0 | **DATUM** | 0 |
-| **STABILITY** | 4 | ➕➕ | ➕ | - | **DATUM** | 0 |
-| **Score (+)** | | 33 | 5 | 13 | **0** | 0 |
-| **Score (-)** | | 46 | 31 | 31 | **0** | 24 |
-| **Total** | | -13 | -26 | -18 | **0** | -24 |
+| Design Objectives | Weight | Concept 1 | Concept 2 | Concept 3 (Datum) | Concept 4 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Production Cost** | 8 | + | 0 | D | + |
+| **Aesthetics** | 6 | - | + | D | 0 |
+| **Safety** | 7 | + | + | + | D |
+| **Power Efficiency** | 10 | - | 0 | D | - |
+| **Complexity in Usage** | 9 | + | + | D | 0 |
+| **Portability** | 5 | - | 0 | D | 0 |
+| **Range** | 10 | + | D | 0 | + |
+| **Stability** | 4 | + | + | + | D |
+| **Score (+)** | — | 3 | 2 | 3 | 4 |
+| **Score (-)** | — | 3 | 1 | 0 | 0 |
+| **Net Total** | — | 0 | 1 | 3 | 4 |
 
 
 # Justification for Pugh Chart Scores
@@ -82,24 +82,24 @@
 2. Rechargeable Battery : LiFePo4 Battery
 3. Controller : ESP32
 4. Illumination : RGB LED
-5. Height/Angle Adjustment Mechanism : Gooseneck
-6. Base Stability/Attachment Method : Suction
-7. Movement Mechanism: Geared Motor Shaft with Continuous Slip-Ring Swivel
-<img width="200" height="200" alt="images" src="https://github.com/user-attachments/assets/56b77264-75a0-449e-949c-3e007237a1c5" />
+5. Base Stability/Attachment Method : Tripod
+6. Movement Mechanism: Articulated Arm
 
 
 ## Product Architecture
 
-| Part | Function |
-|---|---|
-| PIR sensor | Detects motion of people nearby |
-| ESP8266 | Reads sensor and controls light |
-| RGB LED | Produces light in mixed colours |
-| Gooseneck | Bends to aim the light |
-| Suction base | Grips smooth surface to mount lamp |
-| Battery | Stores energy to power lamp |
-| Voltage regulator | Keeps voltage safe and steady |
-| Charging module | Safely recharges the battery when needed |
+
+| Part / Component | Function |
+| :--- | :--- |
+| **PIR Sensor** | Detects human motion via infrared radiation changes. |
+| **LiFePO4 Battery** | Provides safe and durable rechargeable power source. |
+| **ESP32 Microcontroller** | Controls sensor data and handles system processing. |
+| **RGB LED** | Serves as the primary adjustable illumination source. |
+| **Articulated Arm** | Allows flexible positioning across multiple movement axes. |
+| **Tripod Base** | Offers stable standalone support and high portability. |
+| **Voltage Regulator** | Steps down and stabilizes the operating voltage. |
+| **Charging Module** | Manages safe battery recharging and prevents damage. |
+| **Micro Servo Motor** | Controls precise angular movement of articulated joints. |
 
 
 ## Function Clustering
@@ -111,12 +111,13 @@
 
  **Subsystem List**
 
-| Sl. No. | Subsystem |
-|---|---|
-| 1 | SENSING UNIT (PIR SENSOR) |
-| 2 | CONTROLLER UNIT (ESP8266) |
-| 3 | LIGHTING UNIT (RGB LED) |
-| 4 | MECHANICAL ADJUSTMENT UNIT () |
+| Sl. No. | Subsystem | Component / Description |
+| :---: | :--- | :--- |
+| 1 | **Sensing Unit** | PIR Sensor |
+| 2 | **Controller Unit** | ESP32 |
+| 3 | **Lighting Unit** | RGB LED |
+| 4 | **Mechanism** | Articulated Arm |
+
 
  **Interaction Details**
 

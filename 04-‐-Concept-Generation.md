@@ -47,12 +47,12 @@
 
 ## Design 1
 
-<img width="960" height="1280" alt="WhatsApp Image 2026-10-18 at 22 39 40" src="https://github.com/user-attachments/assets/fd56e8bb-a878-466f-a84c-297e0d60b01c" />
+<img width="900" height="1000" alt="WhatsApp Image 2026-10-18 at 22 39 40" src="https://github.com/user-attachments/assets/fd56e8bb-a878-466f-a84c-297e0d60b01c" />
 
 
 ## Design 2
 
-<img width="1034" height="1464" alt="WhatsApp Image 2026-10-18 at 22 30 46" src="https://github.com/user-attachments/assets/11d30cdb-3e56-4990-bdd1-004b887dd976" />
+<img width="900" height="1000" alt="WhatsApp Image 2026-10-18 at 22 30 46" src="https://github.com/user-attachments/assets/11d30cdb-3e56-4990-bdd1-004b887dd976" />
 <img width="400" height="400" alt="WhatsApp Image 2026-10-18 at 22 31 08" src="https://github.com/user-attachments/assets/6e1babae-4c6a-4ed8-985c-3e3feaeac6b4" />
 
 

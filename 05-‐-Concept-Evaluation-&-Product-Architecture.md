@@ -100,7 +100,8 @@
 
 ## Function Clustering
 
-<img width="1900" height="1000" alt="functional_clustering_flowchart" src="https://github.com/user-attachments/assets/e36236eb-eb01-4283-892b-325f77ba32fe" />
+<img width="1800" height="1000" alt="smart_lamp_function_clustering" src="https://github.com/user-attachments/assets/7ed339ff-fdf1-49d8-b008-a06c6fcad6b9" />
+
 
 
 ## Interaction Between Subsystems : 

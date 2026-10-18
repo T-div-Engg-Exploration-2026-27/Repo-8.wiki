@@ -53,7 +53,7 @@
 ## Design 2
 
 <img width="1034" height="1464" alt="WhatsApp Image 2026-10-18 at 22 30 46" src="https://github.com/user-attachments/assets/11d30cdb-3e56-4990-bdd1-004b887dd976" />
-<img width="1600" height="1574" alt="WhatsApp Image 2026-10-18 at 22 31 08" src="https://github.com/user-attachments/assets/6e1babae-4c6a-4ed8-985c-3e3feaeac6b4" />
+<img width="400" height="400" alt="WhatsApp Image 2026-10-18 at 22 31 08" src="https://github.com/user-attachments/assets/6e1babae-4c6a-4ed8-985c-3e3feaeac6b4" />
 
 
 ## Design 3

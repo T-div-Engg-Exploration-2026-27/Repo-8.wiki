@@ -58,6 +58,8 @@
 
 ## Design 3
 
+<img width="900" height="1000" alt="WhatsApp Image 2026-10-19 at 01 00 17" src="https://github.com/user-attachments/assets/37a6c3e5-dff9-49bd-a869-b335f89e6abb" />
+
 
 ## Design 4
 

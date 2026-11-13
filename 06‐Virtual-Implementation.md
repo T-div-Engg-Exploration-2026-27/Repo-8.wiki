@@ -55,7 +55,7 @@
 
 ## Flow Chart
 
-<img width="1792" height="2400" alt="LAMP FLOWCHART" src="https://github.com/user-attachments/assets/20a5cd59-3762-4fa8-bc7a-925f408d0c26" />
+<img width="1700" height="2000" alt="LAMP FLOWCHART" src="https://github.com/user-attachments/assets/20a5cd59-3762-4fa8-bc7a-925f408d0c26" />
 
 ## Bill of Materials
 

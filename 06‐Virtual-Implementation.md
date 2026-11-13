@@ -6,16 +6,40 @@
 **Part Studios**
 
 *Robot Base*
+|
+|
+|
 *Robot Torso*
+|
+|
+|
 *Articulated Arm*
+|
+|
+|
 *Lamp Head*
+|
+|
+|
 
 **Assemblies**
 
 *Robot Base*
+|
+|
+|
 *Robot Torso*
+|
+|
+|
 *Articulated Arm*
+|
+|
+|
 *Lamp Head*
+|
+|
+|
 
 ## Circuit Diagram
 

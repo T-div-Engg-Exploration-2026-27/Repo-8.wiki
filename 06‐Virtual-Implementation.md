@@ -45,7 +45,7 @@
 
 ## Circuit Diagram
 
-<img width="1280" height="900" alt="circuit" src="https://github.com/user-attachments/assets/4c9c164d-51fe-4da8-bb9c-4a8f94b0ce5c" />
+<img width="1080" height="900" alt="circuit" src="https://github.com/user-attachments/assets/4c9c164d-51fe-4da8-bb9c-4a8f94b0ce5c" />
 
 
 ## Flow Chart

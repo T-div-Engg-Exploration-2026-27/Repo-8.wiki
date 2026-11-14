@@ -45,7 +45,7 @@
 
 ## Circuit Diagram
 
-<img width="2698" height="893" alt="space_rover_circuit_labeled" src="https://github.com/user-attachments/assets/8a32991d-13a9-4bb9-b0f6-bb36e9f15267" />
+<img width="2698" height="600" alt="space_rover_circuit_labeled" src="https://github.com/user-attachments/assets/8a32991d-13a9-4bb9-b0f6-bb36e9f15267" />
 
 
 ## Flow Chart

@@ -59,7 +59,8 @@
 
 ## Circuit Diagram
 
-<img width="1424" height="748" alt="WhatsApp Image 2026-11-14 at 11 09 43" src="https://github.com/user-attachments/assets/3abf374f-4250-48ac-bbb7-d15783957282" />
+<img width="1400" height="900" alt="circuit (1)" src="https://github.com/user-attachments/assets/b451122a-0468-4649-9ca9-48aad0c37d39" />
+
 
 ## Flow Chart
 

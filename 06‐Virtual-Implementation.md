@@ -1,6 +1,20 @@
 ## 2-Dimensional Sketches
 
+**Rover Base**
 
+<img width="990" height="1280" alt="WhatsApp Image 2026-11-13 at 23 28 55 (1)" src="https://github.com/user-attachments/assets/8941add4-56ba-4c12-8639-dd3a4167bada" />
+
+**Rover Torso**
+
+<img width="1280" height="900" alt="WhatsApp Image 2026-11-13 at 23 28 56" src="https://github.com/user-attachments/assets/03676573-c626-4ed5-a9fd-2f9d7692a6d5" />
+
+**Articulated Arm and Lamp Head**
+
+<img width="1280" height="900" alt="WhatsApp Image 2026-11-13 at 23 28 55 (2)" src="https://github.com/user-attachments/assets/57803f34-dda6-41b7-bdb6-067abaeca842" />
+
+**Overall Smart Robo Lamp**
+
+<img width="900" height="1280" alt="WhatsApp Image 2026-11-13 at 23 28 55" src="https://github.com/user-attachments/assets/60a526be-7fb5-4428-9f56-e88f35300393" />
 
 
 ## 3-Dimensional Modelling
@@ -45,12 +59,12 @@
 
 ## Circuit Diagram
 
-<img width="2698" height="600" alt="space_rover_circuit_labeled" src="https://github.com/user-attachments/assets/8a32991d-13a9-4bb9-b0f6-bb36e9f15267" />
-
+<img width="1424" height="748" alt="WhatsApp Image 2026-11-14 at 11 09 43" src="https://github.com/user-attachments/assets/3abf374f-4250-48ac-bbb7-d15783957282" />
 
 ## Flow Chart
 
-<img width="1700" height="2000" alt="LAMP FLOWCHART" src="https://github.com/user-attachments/assets/20a5cd59-3762-4fa8-bc7a-925f408d0c26" />
+<img width="900" height="1280" alt="WhatsApp Image  2026-11-14 at 11 09 43" src="https://github.com/user-attachments/assets/a8e09683-edfa-4418-afd5-a03eb0a1187d" />
+
 
 ## Bill of Materials
 

@@ -19,43 +19,49 @@
 
 ## 3-Dimensional Modelling
 
-**Part Studios**
-
-*Robot Base*
-|
-|
-|
-*Robot Torso*
-|
-|
-|
-*Articulated Arm*
-|
-|
-|
-*Lamp Head*
-|
-|
-|
-
 **Assemblies**
 
 *Robot Base*
-|
-|
-|
+
+<img width="370" height="300" alt="Screenshot 2026-11-14 134058" src="https://github.com/user-attachments/assets/c8dd5178-8b4a-450d-a4c7-23b6c1abf558" />
+
+<img width="370" height="300" alt="Screenshot 2026-11-14 134115" src="https://github.com/user-attachments/assets/ae7cf06e-646a-42dc-8afa-24640fd04893" />
+
+<img width="370" height="300" alt="Screenshot 2026-11-14 134127" src="https://github.com/user-attachments/assets/f0cb03bd-6399-4836-a594-05b654f991c8" />
+
+<img width="370" height="300" alt="Screenshot 2026-11-14 134137" src="https://github.com/user-attachments/assets/21d87a58-caf9-48ca-b980-f3ef935c4aa3" />
+
 *Robot Torso*
-|
-|
-|
+
+<img width="370" height="300" alt="Screenshot 2026-11-14 134643" src="https://github.com/user-attachments/assets/abdaa465-96f9-41e0-9553-ccf11646f3f0" />
+
+<img width="370" height="300" alt="Screenshot 2026-11-14 134701" src="https://github.com/user-attachments/assets/3be3f08b-20f0-4b08-814c-1978bfb96fd3" />
+
+<img width="370" height="300" alt="Screenshot 2026-11-14 134711" src="https://github.com/user-attachments/assets/5375d018-0826-4cde-8138-7f10cce1823d" />
+
+
 *Articulated Arm*
-|
-|
-|
+
+<img width="370" height="300" alt="Screenshot 2026-11-14 134846" src="https://github.com/user-attachments/assets/628d555e-e0c4-467b-a533-504e875e0003" />
+
+<img width="370" height="300" alt="Screenshot 2026-11-14 134919" src="https://github.com/user-attachments/assets/9a9862d1-930e-4aec-b53f-656b76cd288f" />
+
+
 *Lamp Head*
-|
-|
-|
+
+<img width="370" height="300" alt="Screenshot 2026-11-14 135334" src="https://github.com/user-attachments/assets/3a76c8d4-2d1c-4928-b280-1f7638db8565" />
+
+<img width="370" height="300" alt="Screenshot 2026-11-14 135346" src="https://github.com/user-attachments/assets/318b14e6-a541-4fff-b461-e7f0d5e804b8" />
+
+<img width="370" height="300" alt="Screenshot 2026-11-14 135358" src="https://github.com/user-attachments/assets/69298d3c-0977-4a44-88cf-252c853c13e8" />
+
+
+
+**Smart Robo Lamp - Final Assembly**
+
+<img width="310" height="300" alt="Screenshot 2026-11-14 121724" src="https://github.com/user-attachments/assets/70c89d0b-b37b-4de3-9901-9a4ce736f89a" />
+
+<img width="310" height="300" alt="Screenshot 2026-11-14 121739" src="https://github.com/user-attachments/assets/9333a30f-17f7-4089-9a5e-c8c58df927e1" />
 
 ## Circuit Diagram
 

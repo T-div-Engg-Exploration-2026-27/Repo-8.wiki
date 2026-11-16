@@ -78,45 +78,41 @@
 
 | Sl. No. | Part Name / Drawing | Person Responsible | Name of the Material | Specification | Qty | Fabrication Process if Needed |
 |:---:|---|---|---|---|:---:|---|
-| 1 | ESP32 Development Board | — | Electronic Component | ESP32-WROOM-32, 3.3V logic | 1 | Ready-made |
-| 2 | Rechargeable Battery | — | Battery Pack | 12.8V; confirm chemistry and capacity | 1 | Ready-made |
-| 3 | Battery Management System (BMS) | — | Electronic Component | Compatible with battery chemistry; only if not built in | 1 | Ready-made |
-| 4 | DC-DC Buck Converter | — | Electronic Component | Battery voltage to regulated 5V output | 1 | Ready-made |
-| 5 | Main Power Switch | — | Electrical Component | Rated for battery voltage and system current | 1 | Ready-made |
-| 6 | Wheel Enable Switch | — | Electrical Component | Motor enable / disable switch | 1 | Ready-made |
-| 7 | Lamp and Display Switch | — | Electrical Component | ON/OFF switch for lamp and OLED | 1 | Ready-made |
-| 8 | DC Geared Motors | — | Electrical Component | Compatible voltage and required torque | 2 | Ready-made |
-| 9 | Dual-Channel Motor Driver | — | Electronic Component | H-bridge driver compatible with motor voltage and stall current | 1 | Ready-made |
-| 10 | Drive Wheels | — | Rubber / Plastic | Compatible with motor shafts | 2 | Ready-made |
-| 11 | Supporting Wheels | — | Rubber / Plastic | Passive caster wheels for rover stability | 2 | Ready-made |
-| 12 | PIR Motion Sensor | — | Electronic Component | HC-SR501 or compatible module | 1 | Ready-made |
-| 13 | OLED Display | — | Electronic Component | 0.96-inch, 128 × 64, I2C interface | 1 | Ready-made |
-| 14 | White Lamp LED | — | Electronic Component | High-brightness white COB LED for study lighting | 1 | Ready-made |
-| 15 | LED Driver | — | Electronic Component | Constant-current driver compatible with selected LED | 1 | Ready-made |
-| 16 | Battery Charger | — | Electrical Component | Charger matched to battery chemistry and configuration | 1 | Ready-made |
-| 17 | Fuse and Fuse Holder | — | Electrical Component | Suitable DC voltage and current rating | 1 | Ready-made |
-| 18 | Rover Base Chassis | — | PETG / PLA+ Filament | Rounded base, approximately 218 × 218 mm | 1 | 3D Printing |
-| 19 | Robot Torso | — | PETG / PLA+ Filament | Rounded body enclosure, approximately 80 mm wide | 1 | 3D Printing |
-| 20 | Motor Mounts | — | PETG / PLA+ Filament | Reinforced brackets matching motor dimensions | 2 | 3D Printing |
-| 21 | Battery Holder | — | PETG / PLA+ Filament | Custom holder matching actual battery dimensions | 1 | 3D Printing |
-| 22 | Electronics Mounting Plate | — | 3 mm Acrylic Sheet | Approximately 180 × 150 mm | 1 | Laser Cutting / Drilling |
-| 23 | OLED Display Holder | — | PETG / PLA+ Filament | Front display mounting frame | 1 | 3D Printing |
-| 24 | PIR Sensor Holder | — | PETG / PLA+ Filament | Holder matching sensor dimensions | 1 | 3D Printing |
-| 25 | Lamp Head Housing | — | PETG / PLA+ Filament | Housing for LED, heatsink and diffuser | 1 | 3D Printing |
-| 26 | Flexible Gooseneck | — | Flexible Metal Tube | Position-holding neck, approximately 14 mm diameter | 1 | Ready-made |
-| 27 | Gooseneck Mounting Fittings | — | Metal | Compatible threaded ends or mounting clamps | 1 Set | Ready-made / Drilling |
-| 28 | LED Heatsink | — | Aluminium | Compatible with selected COB LED | 1 | Ready-made |
-| 29 | Lamp Diffuser | — | Frosted Acrylic | Sized to fit lamp head | 1 | Laser Cutting |
-| 30 | Removable Covers | — | PETG / PLA+ Filament | Access covers for electronics and battery | 2 | 3D Printing |
-| 31 | Cable Clips | — | PETG / PLA+ Filament | Small clips for internal wire management | 6 | 3D Printing |
-| 32 | OLED Face Cover | — | 2 mm Acrylic Sheet | Approximately 100 × 100 mm; cut to display shape | 1 | Laser Cutting |
-| 33 | M3 Bolts, Nuts and Washers | — | Stainless Steel | For electronics and removable covers | 1 Set | Ready-made |
-| 34 | M4 Bolts, Nuts and Washers | — | Stainless Steel | For chassis and torso mounting | 1 Set | Ready-made |
-| 35 | Cable Ties | — | Nylon | Small size, for wire management | 10 | Ready-made |
-| 36 | Heat Shrink Tubing | — | Polyolefin | 2 mm / 4 mm / 6 mm assorted | 1 Set | Ready-made |
-| 37 | Electrical Hookup Wire | — | Insulated Copper Wire | Suitable gauge for motor and power connections | As Required | Cutting / Stripping |
-| 38 | Jumper Wires | — | Insulated Copper Wire | Male-to-female, for ESP32 connections | 10 | Ready-made |
-| 39 | Electrical Insulation Tape | — | PVC | For insulating electrical connections | 1 Roll | Ready-made |
-| 40 | 3D Printing Filament | — | PETG / PLA+ | For chassis, torso, holders and covers | As Required | 3D Printing |
-
-
+| 1 | ESP32 Development Board | | Electronic Module | ESP32-WROOM-32, 3.3V logic | 1 | Ready-made |
+| 2 | Rechargeable Battery | | Battery Pack | 12.8V; confirm chemistry and capacity | 1 | Ready-made |
+| 3 | Battery Management System (BMS) | | Electronic Module | Compatible with battery chemistry; omit if built into battery | 1 | Ready-made |
+| 4 | DC-DC Buck Converter | | Electronic Module | Battery voltage to regulated 5V | 1 | Ready-made |
+| 5 | Main Power Switch | | Electrical Component | Rated for battery voltage and system current | 1 | Ready-made |
+| 6 | Wheel Enable Switch | | Electrical Component | Motor enable / disable switch | 1 | Ready-made |
+| 7 | Lamp and Display Switch | | Electrical Component | ON/OFF switch | 1 | Ready-made |
+| 8 | DC Geared Motors | | Electrical Component | Compatible with battery and motor driver | 2 | Ready-made |
+| 9 | Dual-Channel Motor Driver | | Electronic Module | H-bridge, suitable for both motors' stall current | 1 | Ready-made |
+| 10 | Rover Wheels | | Rubber / Plastic | 48mm diameter × 18mm width; compatible with motor shafts | 4 | Ready-made |
+| 11 | PIR Motion Sensor | | Electronic Module | HC-SR501 or compatible | 1 | Ready-made |
+| 12 | OLED Display | | Electronic Module | 0.96-inch, 128×64, I2C | 1 | Ready-made |
+| 13 | White Lamp LED | | LED Component | High-brightness white LED / COB LED | 1 | Ready-made |
+| 14 | LED Driver | | Electronic Module | Constant-current driver matching selected LED | 1 | Ready-made |
+| 15 | Buzzer | | Electronic Component | 5V active buzzer | 1 | Ready-made |
+| 16 | Battery Charger | | Electrical Component | Charger matching confirmed battery chemistry and configuration | 1 | Ready-made |
+| 17 | Charging Port / Socket | | Electrical Component | Panel-mount, keyed 2-pin DC connector rated for charger current | 1 | Mount in base |
+| 18 | Charging Port Cover | | PETG / PLA+ | Protective cover for charging socket | 1 | 3D printing |
+| 19 | Fuse and Fuse Holder | | Electrical Component | DC-rated; selected according to system current | 1 | Ready-made |
+| 20 | Rounded Rover Base Chassis | | PETG / PLA+ | Approximately 218 × 218 × 70mm | 1 | 3D printing |
+| 21 | Motor Mounts | | PETG / PLA+ | Designed to fit selected motors | 2 | 3D printing |
+| 22 | Battery Holder | | PETG / PLA+ | Sized according to actual battery dimensions | 1 | 3D printing |
+| 23 | Electronics Mounting Plate | | PETG / PLA+ | Sized to fit inside rover base | 1 | 3D printing |
+| 24 | Removable Bottom Cover | | PETG / PLA+ | Fits base; provides access to battery and electronics | 1 | 3D printing |
+| 25 | Torso Mounting Supports | | PETG / PLA+ | Supports and secures torso to rover base | 1 Set | 3D printing |
+| 26 | Gooseneck Flexible Tube | | Flexible Metal Gooseneck | Approximately 14mm diameter × 120mm usable height | 1 | Ready-made |
+| 27 | Gooseneck Mounting Adapter | | PETG / PLA+ | Approximately 25mm base; matches gooseneck fitting | 1 | 3D printing |
+| 28 | Lamp Head Housing | | PETG / PLA+ | Approximately 110 × 70 × 30mm | 1 | 3D printing |
+| 29 | LED Mount / Heat Sink | | Aluminium | Sized according to selected LED; dissipates heat | 1 | Ready-made / fitting |
+| 30 | Lamp Diffuser | | Frosted Acrylic | Sized to fit lamp head | 1 | Cutting |
+| 31 | M3 Bolts and Nuts | | Stainless Steel | M3; for electronics and removable covers | 1 Set | Ready-made |
+| 32 | M4 Bolts and Nuts | | Stainless Steel | M4; for chassis and torso mounting | 1 Set | Ready-made |
+| 33 | Washers | | Stainless Steel | Compatible with M3 and M4 fasteners | 1 Set | Ready-made |
+| 34 | Electrical Hookup Wire | | Insulated Copper Wire | Suitable gauge for motor and electronics current | As Required | Cutting |
+| 35 | Jumper Wires | | Insulated Wire | Male-to-female, for module connections | 1 Set | Ready-made |
+| 36 | Heat Shrink Tubing | | Insulating Material | Assorted sizes for wire joints | 1 Set | Cutting |
+| 37 | Cable Ties | | Nylon | Small size, for wire management | 1 Set | Ready-made |
+| 38 | 3D Printing Filament | | PETG / PLA+ | For chassis, torso supports, covers and lamp head | As Required | 3D printing |

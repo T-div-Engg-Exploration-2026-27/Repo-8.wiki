@@ -2,19 +2,29 @@
 
 **Rover Base**
 
-<img width="990" height="1280" alt="WhatsApp Image 2026-11-13 at 23 28 55 (1)" src="https://github.com/user-attachments/assets/8941add4-56ba-4c12-8639-dd3a4167bada" />
+<img width="1280" height="900" alt="20261118_140222" src="https://github.com/user-attachments/assets/2b6516d3-48c5-4e14-914f-52d0f6a4bcf3" />
+
+<img width="1280" height="900" alt="20261118_140152" src="https://github.com/user-attachments/assets/1d7dd373-465d-41e8-91cd-385baa938474" />
 
 **Rover Torso**
 
-<img width="1280" height="900" alt="WhatsApp Image 2026-11-13 at 23 28 56" src="https://github.com/user-attachments/assets/03676573-c626-4ed5-a9fd-2f9d7692a6d5" />
+<img width="1280" height="900" alt="20261118_140326" src="https://github.com/user-attachments/assets/76d1e677-d109-469e-9c55-5954670ed6a2" />
+
+<img width="900" height="1280" alt="20261118_140257" src="https://github.com/user-attachments/assets/d5aa0694-1fd1-4704-85fa-6a6f1a4c336e" />
+
 
 **Articulated Arm and Lamp Head**
 
-<img width="1280" height="900" alt="WhatsApp Image 2026-11-13 at 23 28 55 (2)" src="https://github.com/user-attachments/assets/57803f34-dda6-41b7-bdb6-067abaeca842" />
+<img width="900" height="1280" alt="20261118_135700" src="https://github.com/user-attachments/assets/2dd604ee-1532-4307-a6aa-832123facdde" />
+
+<img width="1280" height="900" alt="20261118_135737" src="https://github.com/user-attachments/assets/a3a5153b-7236-4ee7-becc-744a265f2928" />
+
 
 **Overall Smart Robo Lamp**
 
-<img width="900" height="1280" alt="WhatsApp Image 2026-11-13 at 23 28 55" src="https://github.com/user-attachments/assets/60a526be-7fb5-4428-9f56-e88f35300393" />
+<img width="900" height="1280" alt="20261118_135552" src="https://github.com/user-attachments/assets/8643576a-76f8-4f8b-b57a-d439967cb462" />
+
+<img width="900" height="1280" alt="20261118_135932" src="https://github.com/user-attachments/assets/51dd899f-4f93-4392-b728-237d94aa7281" />
 
 
 ## 3-Dimensional Modelling

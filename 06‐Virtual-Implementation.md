@@ -78,7 +78,7 @@
 
 ## Circuit Diagram
 
-<img width="1400" height="900" alt="circuit (1)" src="https://github.com/user-attachments/assets/d332fb64-5502-4b32-8145-b82bd786aaa9" />
+<img width="1400" height="1500" alt="lamp-circuit" src="https://github.com/user-attachments/assets/41e053dc-e139-40de-923a-8a7b654a54e3" />
 
 
 ## Flow Chart

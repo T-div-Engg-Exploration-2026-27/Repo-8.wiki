@@ -13,7 +13,7 @@
 <img width="900" height="1280" alt="20261118_140257" src="https://github.com/user-attachments/assets/d5aa0694-1fd1-4704-85fa-6a6f1a4c336e" />
 
 
-**Articulated Arm and Lamp Head**
+**Gooseneck and Lamp Head**
 
 <img width="900" height="1280" alt="20261118_135700" src="https://github.com/user-attachments/assets/2dd604ee-1532-4307-a6aa-832123facdde" />
 
@@ -33,13 +33,14 @@
 
 *Robot Base*
 
-<img width="370" height="300" alt="Screenshot 2026-11-14 134058" src="https://github.com/user-attachments/assets/c8dd5178-8b4a-450d-a4c7-23b6c1abf558" />
+<img width="370" height="300" alt="Screenshot 2026-11-25 085249" src="https://github.com/user-attachments/assets/64d51cf9-a723-4962-8c28-84794c469bae" />
 
-<img width="370" height="300" alt="Screenshot 2026-11-14 134115" src="https://github.com/user-attachments/assets/ae7cf06e-646a-42dc-8afa-24640fd04893" />
+<img width="370" height="300" alt="Screenshot 2026-11-25 085257" src="https://github.com/user-attachments/assets/28a29d36-bd05-4a60-89bb-a87be339258f" />
 
-<img width="370" height="300" alt="Screenshot 2026-11-14 134127" src="https://github.com/user-attachments/assets/f0cb03bd-6399-4836-a594-05b654f991c8" />
+<img width="370" height="300" alt="Screenshot 2026-11-25 085306" src="https://github.com/user-attachments/assets/dfaebfc3-16ff-499e-985a-407e63ba2040" />
 
-<img width="370" height="300" alt="Screenshot 2026-11-14 134137" src="https://github.com/user-attachments/assets/21d87a58-caf9-48ca-b980-f3ef935c4aa3" />
+<img width="370" height="300" alt="Screenshot 2026-11-25 085322" src="https://github.com/user-attachments/assets/b2167e32-636e-488f-a883-e7d8a4a4119b" />
+
 
 *Robot Torso*
 
@@ -50,11 +51,12 @@
 <img width="370" height="300" alt="Screenshot 2026-11-14 134711" src="https://github.com/user-attachments/assets/5375d018-0826-4cde-8138-7f10cce1823d" />
 
 
-*Articulated Arm*
+*Gooseneck*
 
-<img width="370" height="300" alt="Screenshot 2026-11-14 134846" src="https://github.com/user-attachments/assets/628d555e-e0c4-467b-a533-504e875e0003" />
+<img width="370" height="300" alt="Screenshot 2026-11-25 084914" src="https://github.com/user-attachments/assets/36d0b368-aa2f-4c08-bd27-ac89df3f8280" />
 
-<img width="370" height="300" alt="Screenshot 2026-11-14 134919" src="https://github.com/user-attachments/assets/9a9862d1-930e-4aec-b53f-656b76cd288f" />
+<img width="370" height="300" alt="Screenshot 2026-11-25 084926" src="https://github.com/user-attachments/assets/af6ce6f8-ff22-429e-8b1a-2d09c299a99d" />
+
 
 
 *Lamp Head*
@@ -69,9 +71,10 @@
 
 **Smart Robo Lamp - Final Assembly**
 
-<img width="310" height="300" alt="Screenshot 2026-11-14 121724" src="https://github.com/user-attachments/assets/70c89d0b-b37b-4de3-9901-9a4ce736f89a" />
+<img width="310" height="300" alt="Screenshot 2026-11-25 085428" src="https://github.com/user-attachments/assets/3ee86d61-d72e-4526-b366-edeaacbe3846" />
 
-<img width="310" height="300" alt="Screenshot 2026-11-14 121739" src="https://github.com/user-attachments/assets/9333a30f-17f7-4089-9a5e-c8c58df927e1" />
+<img width="310" height="300" alt="Screenshot 2026-11-25 085443" src="https://github.com/user-attachments/assets/c3a5aa4a-8d34-4c4a-bc42-2f3ce786cf66" />
+
 
 ## Circuit Diagram
 
@@ -80,7 +83,7 @@
 
 ## Flow Chart
 
-<img width="900" height="1280" alt="WhatsApp Image  2026-11-14 at 11 09 43" src="https://github.com/user-attachments/assets/a8e09683-edfa-4418-afd5-a03eb0a1187d" />
+<img width="900" height="1280" alt="WhatsApp Image 2026-11-24 at 22 45 03" src="https://github.com/user-attachments/assets/89a5bdc9-3e2b-438c-9062-40ad3724a0ec" />
 
 
 ## Bill of Materials

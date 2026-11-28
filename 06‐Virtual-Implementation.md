@@ -88,75 +88,62 @@
 
 ## Bill of Materials
 
-
-# SPACE ROVER SMART STUDY LAMP
-## COMPLETE BILL OF MATERIALS
-
-| Sl. No. | Sprint No. | Date | Part Name / Drawing | Name of the Consumable | Specification | Qty | Student Sign | Guide Sign | Issued Staff Sign |
-|:---:|:---:|:---:|---|---|---|:---:|:---:|:---:|:---:|
-| **A** | | | **ELECTRICAL AND ELECTRONIC COMPONENTS** | | | | | | |
-| 1 | | | ESP32 Development Board | Microcontroller | ESP32 DevKit V1, ESP-WROOM-32, 3.3V logic | 1 | | | |
-| 2 | | | Battery Pack | Rechargeable Li-ion Battery | 4S pack, 14.8V nominal, 16.8V fully charged, matched 18650 cells | 1 | | | |
-| 3 | | | Battery Management System | BMS Module | 4S Li-ion BMS with cell balancing and overcharge/over-discharge protection; current rating matched to motor load | 1 | | | |
-| 4 | | | Battery Charger | Li-ion Charger | 16.8V CC/CV charger compatible with 4S Li-ion battery | 1 | | | |
-| 5 | | | Voltage Regulator | DC-DC Buck Converter | Input compatible with 4S battery, regulated 5V output, minimum 3A | 1 | | | |
-| 6 | | | Motor Power Regulator | DC-DC Buck Converter | Input compatible with 4S battery, adjustable output matched to selected motors, current rating above combined motor stall current | 1 | | | |
-| 7 | | | DC Gear Motor | Geared DC Motor | 12V metal gear motor, approximately 100 RPM, 6mm D-shaped shaft; select a motor with stall current compatible with its driver | 2 | | | |
-| 8 | | | Motor Driver | H-Bridge Motor Driver Module | DRV8871-type, one module per motor, compatible with motor voltage and stall current | 2 | | | |
-| 9 | | | Power Switch | SPST Switch | DC-rated ON/OFF switch for lamp, display and electronics power | 1 | | | |
-| 10 | | | Motor Enable Switch | SPST Switch | DC-rated ON/OFF switch for enabling/disabling wheel movement | 1 | | | |
-| 11 | | | PIR Sensor | Motion Sensor | Mini AM312 PIR sensor, 3.3V-compatible output | 1 | | | |
-| 12 | | | OLED Display | Display Module | 0.96-inch, 128 × 64 pixels, SSD1306, I2C interface | 2 | | | |
-| 13 | | | I2C Multiplexer | I2C Module | TCA9548A, for connecting two OLED displays with the same I2C address | 1 | | | |
-| 14 | | | RGB LED Ring | Addressable LED Ring | WS2812B, 5V, 16 LEDs | 1 | | | |
-| 15 | | | Logic Level Buffer | Logic Buffer Module | 74AHCT125, for 3.3V-to-5V LED data signal conversion | 1 | | | |
-| 16 | | | Main Lamp LED | COB LED | 12V, 5W COB LED, approximately 4000K neutral white | 1 | | | |
-| 17 | | | COB LED Power Supply | DC-DC Buck Converter | 4S battery input to regulated 12V output, minimum 1A | 1 | | | |
-| 18 | | | COB LED Heat Sink | Aluminium Heat Sink | Suitable for 5W COB LED, with thermal paste | 1 | | | |
-| 19 | | | Buzzer | Active Buzzer | 5V active buzzer module | 1 | | | |
-| 20 | | | Fuse | Automotive Blade Fuse | Fuse and holder, rating selected according to measured maximum system current | 1 | | | |
-| 21 | | | Power Connector | DC Power Connector | XT60 connector pair or equivalent, suitable for battery current | 1 pair | | | |
-| 22 | | | Distribution Connector | Terminal Block | Screw terminal block for power distribution | 1 | | | |
-| 23 | | | Electrical Wiring | Insulated Copper Wire | 18 AWG for battery and motor power wiring; 22 AWG for signal wiring | 1 set | | | |
-| 24 | | | Jumper Wires | Male-Female Jumper Wires | For ESP32 and sensor connections | 1 set | | | |
-| 25 | | | USB Cable | Data Cable | USB cable compatible with ESP32 development board | 1 | | | |
-| **B** | | | **MECHANICAL AND WORKSHOP COMPONENTS** | | | | | | |
-| 26 | | | Drive Wheels | Rubber Wheels | 60–70mm diameter, hub compatible with selected motor shaft | 2 | | | |
-| 27 | | | Support Wheels | Caster Wheels | 25–30mm swivel caster wheels | 2 | | | |
-| 28 | | | Aluminium Angle | Aluminium Angle | 10 × 10mm, for motor mounting reinforcement | 2 | | | |
-| 29 | | | Aluminium Flat Strip | Aluminium Strip | Approximately 12 × 2mm, for base reinforcement | 2 | | | |
-| 30 | | | Aluminium Rod | Aluminium Rod | 8mm diameter, for shoulder pivot support | 1 | | | |
-| 31 | | | Aluminium Rod | Aluminium Rod | 6mm diameter, for arm/head pivot support | 1 | | | |
-| 32 | | | Nylon Sleeve | Nylon Sleeve Pipe | 6mm diameter, for protecting wires passing through the moving arm | 1 | | | |
-| 33 | | | Acrylic Sheet | Acrylic Sheet | 3mm thickness, approximately 180 × 150mm, for internal electronics mounting plate | 1 | | | |
-| 34 | | | M3 Fasteners | Bolts, Nuts and Washers | M3 × 10mm bolts with matching M3 nuts and washers | 12 sets | | | |
-| 35 | | | M4 Fasteners | Bolts, Nuts and Washers | M4 × 12mm bolts with matching M4 nuts and washers | 8 sets | | | |
-| 36 | | | M6 Fasteners | Bolts, Locknuts and Washers | M6 × 35mm bolts with matching M6 locknuts and washers | 2 sets | | | |
-| 37 | | | M8 Fasteners | Bolt, Locknut and Washers | M8 × 40mm bolt with matching locknut and washers, for shoulder pivot if required by the design | 1 set | | | |
-| 38 | | | Nylon Washers | Nylon Washers | 6mm inner diameter, for reducing friction at moving joints | 6 | | | |
-| 39 | | | Cable Ties | Nylon Cable Ties | Small size, for wire management | 10 | | | |
-| **C** | | | **3D-PRINTED COMPONENTS** | | | | | | |
-| 40 | | | Rover Base | 3D-Printed Part | Strong base chassis with motor mounts, caster mounts and internal mounting points | 1 | | | |
-| 41 | | | Robot Torso | 3D-Printed Part | Rounded torso shell with two OLED eye openings, PIR nose opening and smile design | 1 | | | |
-| 42 | | | Internal Electronics Tray | 3D-Printed Part | Removable tray for ESP32, converters, BMS and wiring | 1 | | | |
-| 43 | | | Battery Holder | 3D-Printed Part | Battery retaining bracket with ventilation and secure fastening | 1 | | | |
-| 44 | | | Motor Mounts | 3D-Printed Part | Motor mounting brackets compatible with selected motors | 2 | | | |
-| 45 | | | Wheel Guards | 3D-Printed Part | Protective covers for drive wheels, if required by the design | 2 | | | |
-| 46 | | | Robot Head | 3D-Printed Part | Lamp head housing with COB LED mounting and ventilation | 1 | | | |
-| 47 | | | COB LED Holder | 3D-Printed Part | LED positioning frame; heat sink must remain in direct thermal contact with COB | 1 | | | |
-| 48 | | | OLED Display Holders | 3D-Printed Part | Mounting frames for two 0.96-inch OLED displays | 2 | | | |
-| 49 | | | PIR Sensor Holder | 3D-Printed Part | Small front mounting bracket for PIR sensor | 1 | | | |
-| 50 | | | RGB LED Holder | 3D-Printed Part | Mounting frame for RGB LED ring | 1 | | | |
-| 51 | | | Gooseneck Connectors | 3D-Printed Part | End adapters for connecting the purchased gooseneck to torso and lamp head | 2 | | | |
-| 52 | | | Removable Covers | 3D-Printed Part | Covers for electronics access and maintenance | 2 | | | |
-| 53 | | | Cable Clips | 3D-Printed Part | Small clips for routing and securing wires | 6 | | | |
-| 54 | | | Printing Filament | PETG Filament | 1.75mm diameter, suitable for structural robot parts | 1 kg | | | |
-| **D** | | | **ASSEMBLY AND ELECTRICAL CONSUMABLES** | | | | | | |
-| 55 | | | Heat Shrink Tubing | Insulation Tubing | 2mm, 4mm and 6mm assorted sizes | 1 set | | | |
-| 56 | | | Insulating Tape | Electrical Tape | PVC electrical insulation tape | 1 roll | | | |
-| 57 | | | Double-Sided Tape | Adhesive Tape | For temporary positioning and light-duty mounting | 1 roll | | | |
-| 58 | | | Fevibond | Rubber-Based Adhesive | For non-structural bonding | 1 small pack | | | |
-| 59 | | | FeviKwik | Instant Adhesive | For small non-load-bearing attachments | 1 small tube | | | |
-| 60 | | | M-Seal | Epoxy Putty | For minor gap filling and non-critical sealing | 1 small pack | | | |
+| Sl. No. | Sprint No. | Date | Part Name / Drawing | Name of the Consumable | Specification | Qty. | Student Sign | Guide Sign | Issued Staff Sign |
+|---:|---|---|---|---|---|---:|---|---|---|
+| 1 | | | Lamp head | PETG filament | Ivory, 1.75 mm | 1 | | | |
+| 2 | | | Robot torso | PETG filament | Sage green, 1.75 mm | 1 | | | |
+| 3 | | | Round robot base | PETG filament | Sage green, 1.75 mm | 1 | | | |
+| 4 | | | Printing material | PETG filament | 1.75 mm, slicer quantity | As required | | | |
+| 5 | | | Display cover | Acrylic sheet | 2 mm, 100 × 100 mm | 1 | | | |
+| 6 | | | Electronics plate | Acrylic sheet | 3 mm, 180 × 150 mm | 1 | | | |
+| 7 | | | Battery support plate | Acrylic sheet | 4 mm, 100 × 60 mm | 1 | | | |
+| 8 | | | Motor brackets | Aluminium angle | 10 × 10 mm | 2 | | | |
+| 9 | | | Base reinforcement | Aluminium flat strip | 12 × 2 mm | 2 | | | |
+| 10 | | | Rear axle | Solid aluminium rod | Ø10 mm | 1 | | | |
+| 11 | | | Axle retaining collars | Aluminium shaft collars | For Ø10 mm shaft | 2 | | | |
+| 12 | | | Rear axle supports | Bearings | 10 mm inner diameter | 2 | | | |
+| 13 | | | Wire protection | Nylon sleeve | Ø6 mm × 250 mm | 1 | | | |
+| 14 | | | Cable routing | Plastic square pipe | 10 × 10 × 150 mm | 1 | | | |
+| 15 | | | Mounting support | M6 stud rod | Ø6 mm × 100 mm | 1 | | | |
+| 16 | | | Main controller | ESP32 board | 75 × 60 × 40 mm | 1 | | | |
+| 17 | | | Relay modules | Two-channel relay boards | 55 × 35 mm each | 2 | | | |
+| 18 | | | Battery cells | Lithium-ion cells | 3.7 V each, 4S | 4 | | | |
+| 19 | | | Battery holder | 4S battery holder | 80 × 75 × 20 mm | 1 | | | |
+| 20 | | | Battery protection | 4S BMS | 40 × 20 × 10 mm | 1 | | | |
+| 21 | | | Logic power supply | Buck converter | 4S input, regulated 5 V | 1 | | | |
+| 22 | | | Motor power supply | Buck converter | Output matched to motors | 1 | | | |
+| 23 | | | Motor controller | L298N driver | 45 × 45 × 30 mm | 1 | | | |
+| 24 | | | Drive motors | DC geared motors | 65 × 20 × 25 mm | 2 | | | |
+| 25 | | | Front wheels | Rubber wheels | Ø65 × 25 mm | 2 | | | |
+| 26 | | | Rear wheels | Rubber wheels | Ø65 × 25 mm, Ø10 mm bore | 2 | | | |
+| 27 | | | Robot eyes | I²C OLED displays | 0.96 inch | 2 | | | |
+| 28 | | | Motion detection | PIR sensor | Digital output | 1 | | | |
+| 29 | | | Status lighting | RGB LED ring | Addressable, voltage-compatible | 1 | | | |
+| 30 | | | Main study light | COB LED | White, rated voltage/current | 1 | | | |
+| 31 | | | LED power supply | Constant-current driver | Matched to COB LED | 1 | | | |
+| 32 | | | Alarm sound | Buzzer | Ø50 × 20 mm | 1 | | | |
+| 33 | | | Master power control | ON/OFF switch | 20 × 25 mm body, 10 mm neck | 1 | | | |
+| 34 | | | Motor control | ON/OFF switch | 20 × 25 mm body, 10 mm neck | 1 | | | |
+| 35 | | | Circuit protection | DC fuse and holder | Rating matched to load | 1 | | | |
+| 36 | | | Programming connection | USB cable | Compatible with ESP32 | 1 | | | |
+| 37 | | | Internal connections | Single-strand wire | Gauge matched to current | As required | | | |
+| 38 | | | Module connections | Jumper wires | Male/female, compatible | As required | | | |
+| 39 | | | Wire management | Cable ties | Small size | 10 | | | |
+| 40 | | | Joint insulation | Heat-shrink tubing | Ø2 mm | Lab stock | | | |
+| 41 | | | Joint insulation | Heat-shrink tubing | Ø4 mm | Lab stock | | | |
+| 42 | | | Joint insulation | Heat-shrink tubing | Ø6 mm | Lab stock | | | |
+| 43 | | | Wire insulation | Electrical insulating tape | Standard electrical tape | 1 roll | | | |
+| 44 | | | Electrical connections | Soldering lead | Workshop stock | As required | | | |
+| 45 | | | Electronics mounting | M3 bolts | M3 × 10 mm | 12 | | | |
+| 46 | | | Electronics mounting | M3 nuts | M3 compatible | 12 | | | |
+| 47 | | | Electronics mounting | M3 washers | M3 compatible | 12 | | | |
+| 48 | | | Base and torso mounting | M4 bolts | M4 × 12 mm | 8 | | | |
+| 49 | | | Base and torso mounting | M4 nuts | M4 compatible | 8 | | | |
+| 50 | | | Base and torso mounting | M4 washers | M4 compatible | 8 | | | |
+| 51 | | | Component bonding | Fevibond | Available workshop pack | 1 | | | |
+| 52 | | | Small attachments | Fevikwik | Available workshop tube | 1 | | | |
+| 53 | | | Lightweight bonding | Fevicol | Available workshop bottle | 1 | | | |
+| 54 | | | Temporary fixing | Double-sided tape | Standard adhesive tape | 1 roll | | | |
+| 55 | | | Motor mounting | Aluminium L-clamps | Match motor mounting holes | 2 | | | |
 
 ---

@@ -71,16 +71,14 @@
 
 ## Selected Design
 
-<img width="500" height="800" alt="WhatsApp Image 2026-10-18 at 22 30 46" src="https://github.com/user-attachments/assets/3633aa9f-a111-4698-9085-8abb3bf699ee" />
-<img width="400" height="400" alt="WhatsApp Image 2026-10-18 at 22 31 08" src="https://github.com/user-attachments/assets/cb544ca6-a9d1-4c41-94aa-4d9acd426046" />
+<img width="2000" height="1800" alt="20261118_140326" src="https://github.com/user-attachments/assets/ad4d0468-5df0-4ef6-8b47-2021d2fda0ce" />
+
 
 1. Motion Sensing : PIR Sensor
-2. Rechargeable Battery : LiFePo4 Battery
+2. Rechargeable Battery : Li-ion Battery
 3. Controller : ESP32
 4. Illumination : RGB LED
-5. Base Stability/Attachment Method : Tripod
-6. Movement Mechanism: Articulated Arm
-
+5. Movement Mechanism: Gooseneck
 
 ## Product Architecture
 
@@ -88,14 +86,12 @@
 | Part / Component | Function |
 | :--- | :--- |
 | **PIR Sensor** | Detects human motion via infrared radiation changes. |
-| **LiFePO4 Battery** | Provides safe and durable rechargeable power source. |
+| **Li-ion Battery** | Provides safe and durable rechargeable power source. |
 | **ESP32 Microcontroller** | Controls sensor data and handles system processing. |
 | **RGB LED** | Serves as the primary adjustable illumination source. |
-| **Articulated Arm** | Allows flexible positioning across multiple movement axes. |
-| **Tripod Base** | Offers stable standalone support and high portability. |
+| **Gooseneck** | Allows flexible positioning across multiple movement axes. |
 | **Voltage Regulator** | Steps down and stabilizes the operating voltage. |
-| **Charging Module** | Manages safe battery recharging and prevents damage. |
-| **Micro Servo Motor** | Controls precise angular movement of articulated joints. |
+
 
 
 ## Function Clustering
@@ -113,7 +109,7 @@
 | 1 | **Sensing Unit** | PIR Sensor |
 | 2 | **Controller Unit** | ESP32 |
 | 3 | **Lighting Unit** | RGB LED |
-| 4 | **Mechanism** | Articulated Arm |
+| 4 | **Mechanism** | Gooseneck |
 
 
  **Interaction Details**

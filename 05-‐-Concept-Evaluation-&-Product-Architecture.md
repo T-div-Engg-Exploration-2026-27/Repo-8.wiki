@@ -71,7 +71,7 @@
 
 ## Selected Design
 
-<img width="2000" height="1800" alt="20261118_140326" src="https://github.com/user-attachments/assets/ad4d0468-5df0-4ef6-8b47-2021d2fda0ce" />
+<img width="2000" height="1200" alt="20261118_140326" src="https://github.com/user-attachments/assets/ad4d0468-5df0-4ef6-8b47-2021d2fda0ce" />
 
 
 1. Motion Sensing : PIR Sensor

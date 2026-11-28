@@ -1,22 +1,28 @@
 
 ## Functions Table
 
+
 | S.No | Functions from User Perspective | Functions from Designer Perspective |
 |:----:|:--------------------------------|:------------------------------------|
-| 1    | Touch Controls                  | Motion Tracking                     |
-| 2    | Desk Coverage                   | Power Optimization                  |
-| 3    | Tip Protection                  | Durable Housing                     |
-| 4    | Light Portable Body             | Microcontroller Bus                 |
-| 5    | Simple Operation                | Smooth Articulation                 |
-| 6    | Auto Motion-On                  | Compact Frame                       |
-| 7    | Auto Power-Off                  | Light Diffusion                     |
-| 8    | -                               | Signal Filtering                    |
-| 9    | -                               | Tensioned Joints                    |
-| 10   | -                               | Mode Control                        |
-| 11   | -                               | Rechargeable Battery                |
-| 12   | -                               | Position and Angle Adjustment       |
-| 13   | -                               | Illumination Range                  |
-| 14   | -                               | Portability                         |
+| 1 | Automatic Lighting | Motion Detection |
+| 2 | Adjustable Illumination | Power Regulation |
+| 3 | Time and Date Display | OLED Display Integration |
+| 4 | Alarm Notifications | Buzzer Integration |
+| 5 | Portable Movement | Motorized Wheel Mechanism |
+| 6 | Simple Operation | Switch-Based Control |
+| 7 | - | Gooseneck Mechanism |
+| 8 | - | COB Light Integration |
+| 9 | - | RGB LED Integration |
+| 10 | - | Timer-Based Control |
+| 11 | - | Display Programming |
+| 12 | - | Compact Construction |
+| 13 | - | Base Stability |
+| 14 | - | Battery Management |
+| 15 | - | Circuit Protection |
+| 16 | - | Robot-Style Enclosure |
+| 17 | - | Position and Angle Adjustment |
+| 18 | - | Removable Battery Arrangement |
+
 
 ## Morphological Chart
 

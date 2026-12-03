@@ -96,7 +96,8 @@
 
 ## Function Clustering
 
-<img width="1800" height="1000" alt="smart_lamp_function_clustering" src="https://github.com/user-attachments/assets/7ed339ff-fdf1-49d8-b008-a06c6fcad6b9" />
+<img width="1800" height="1000" alt="Smart Lamp Functional Clustering" src="https://github.com/user-attachments/assets/d81b1edd-0487-46aa-8fd4-0e91703f8ad5" />
+
 
 
 

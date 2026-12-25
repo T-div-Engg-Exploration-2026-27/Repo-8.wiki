@@ -71,7 +71,7 @@
 
 ## Selected Design
 
-<img width="2000" height="1200" alt="20261118_140326" src="https://github.com/user-attachments/assets/ad4d0468-5df0-4ef6-8b47-2021d2fda0ce" />
+<img width="1280" height="794" alt="Gemini_Generated_Image_757eb74acd346114" src="https://github.com/user-attachments/assets/5afc0994-b028-493c-80cf-4cb220189aaf" />
 
 
 1. Presence & Proximity Sensing : IR Sensor (3-Pin IR Obstacle / Proximity Module)

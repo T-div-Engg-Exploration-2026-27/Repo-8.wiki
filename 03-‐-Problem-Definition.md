@@ -1,79 +1,80 @@
 # Mechanized Smart Lamp
 
-A lighting-product manufacturer requires a compact smart lamp with controlled mechanical movement, as conventional lamps provide limited flexibility in automatically adjusting their position or direction according to user requirements. The proposed product should allow convenient control of light direction or position while providing simple user interaction, improving usability and adaptability for study tables, workspaces, bedrooms, offices, and educational environments.
+A lighting-product manufacturer requires a compact smart study lamp with adjustable mechanical positioning and interactive desk utilities, as conventional study lamps offer limited lighting adaptability and lack integrated user-assistance features. The proposed product should combine adjustable task lighting with motion sensing, visual information display, audible alerts, and convenient local control without requiring internet access—improving usability, engagement, and adaptability for study tables, workspaces, bedrooms, offices, and educational environments.
 
 
 | Questions | Answers | Objective | Function | Constraint |
 |:---|:---|:---:|:---:|:---:|
-| What user problems should the lamp solve? | Provides convenient, adaptable and comfortable lighting. | ✅ | | |
-| How is it different from regular lamps? | Offers smart operation and improved mobility. | ✅ | | |
-| Can the lamp be easily moved? | Allows convenient movement and positioning. | | ✅ | |
-| Does it need internet access? | No internet connection required. | ✅ | | |
-| Is it easy to install? | Installation within 2 minutes. | | | ✅ |
-| What is the required budget? | Total project cost below ₹7,000. | | | ✅ |
-| Is it battery operated? | Minimum 6-hour operating duration per battery set. | | | ✅ |
-| What safety features are required? | Provides electrical and mechanical safety. | ✅ | | |
-| How much manual control is available? | Allows convenient manual adjustments. | | ✅ | |
-| What is the warranty period? | Target warranty of 1 year. | | | ✅ |
-| How can mechanical hazards be prevented? | Secure construction and protective enclosure. | ✅ | | |
-| What is the maintenance requirement? | Annual maintenance below 5% of purchase cost. | | | ✅ |
-| How can lighting be adjusted? | Adjustable brightness and light direction. | | ✅ | |
-| Is voice control necessary? | Simple manual operation is sufficient. | | ✅ | |
-| What lighting area is required? | Illuminates study surfaces up to 1 metre. | ✅ | | |
-| What are the power requirements? | Total power consumption below 12 W. | | | ✅ |
-| Is it accessible to everyone? | Simple and comfortable operation. | ✅ | | |
-| How can eye strain be reduced? | Uniform lighting with minimal glare. | ✅ | | |
-| What appearance is preferred? | Compact, modern and attractive design. | ✅ | | |
-| Can it support different activities? | Suitable for multiple study activities. | | ✅ | |
+| What user problems should the lamp solve? | Provides adaptable, comfortable, and interactive study lighting. | ✅ | | |
+| How is it different from regular lamps? | Combines motion-sensing automation, displays, smart alerts, and local wireless control. | ✅ | | |
+| Can the lamp be easily moved? | Allows convenient manual repositioning across a desk or workspace. | | ✅ | |
+| How can light direction be adjusted? | Allows convenient manual aiming and positioning of the light source. | | ✅ | |
+| How does the user control the lamp? | Controlled through a simple local wireless interface and manual adjustments. | | ✅ | |
+| Does it need internet access? | Must operate locally with no internet connection required. | | | ✅ |
+| Can it respond to user presence automatically? | Detects nearby movement to automate lighting or trigger responses. | | ✅ | |
+| Does it offer desk utilities beyond lighting? | Displays time, date, reminders, and friendly interactive visuals. | | ✅ | |
+| Can it notify the user of alarms or schedules? | Emits audible alerts for alarms and study reminders. | | ✅ | |
+| Is it easy to set up? | Setup and ready to operate within 2 minutes. | | | ✅ |
+| What is the required budget? | Total project cost strictly below ₹7,000. | | | ✅ |
+| What are the size limits? | Compact envelope within 305 mm per side (base within 200 mm). | | | ✅ |
+| How should the lamp be powered? | Operates on safe low-voltage DC power (≤ 12 V DC). | | | ✅ |
+| What are the power consumption limits? | Total power consumption below 60 W. | | | ✅ |
+| What lighting area is required? | Illuminates study surfaces effectively up to 1 metre. | | | ✅ |
+| What safety features are required? | Ensures electrical, thermal, and mechanical safety with a protective enclosure. | ✅ | | |
+| How can eye strain be reduced? | Delivers uniform, focused lighting with minimal glare. | ✅ | | |
+| What appearance is preferred? | Compact, friendly, and modern desk-companion design. | ✅ | | |
+| What is the maintenance requirement? | Annual maintenance below 5% of purchase cost, with accessible service panels. | | | ✅ |
+| What is the warranty period? | Target warranty of at least 1 year. | | | ✅ |
 
 ---
 
 ## 2. Basic Survey
 
 1. **Unattended Operation:**  
-   Lamps often remain switched ON unnecessarily.
+   Study lamps often remain switched ON unnecessarily when users step away.
 
-2. **Inconvenient Control:**  
-   Manual operation can become inconvenient.
+2. **Poor Light Positioning:**  
+   Conventional lamps offer limited flexibility in directing light accurately across a workspace.
 
 3. **Energy Wastage:**  
-   Unnecessary lighting increases energy consumption.
+   Manual-only lighting without presence detection increases unnecessary power consumption.
 
-4. **Limited Mobility:**  
-   Conventional lamps offer restricted movement.
+4. **Desk Clutter:**  
+   Students and professionals rely on separate devices for lighting, clocks, timers, and alarms.
 
-5. **Poor Positioning:**  
-   Fixed lighting limits adjustment possibilities.
+5. **Internet Dependency in Smart Devices:**  
+   Many existing smart lamps require cloud accounts or constant internet access to function.
 
-6. **User Comfort:**  
-   Users require convenient and comfortable lighting.
+6. **Eye Strain & Glare:**  
+   Poorly directed or harsh lighting causes discomfort during extended study sessions.
 
-7. **Smart Functionality:**  
-   Modern lamps should offer improved usability.
+7. **Need for Engaging User Experience:**  
+   Modern study environments benefit from friendly, interactive, and easily controllable desktop devices.
 
 ---
 
 ## 3. Requirements
 
-- Automatic Operation
-- Efficient Illumination
-- Motion Detection
-- Flexible Positioning
-- Portable Construction
-- Protective Enclosure
+- Adjustable & Focused Illumination
+- Flexible Manual Positioning
+- Motion & Presence Detection
+- Local Wireless Control (No Internet Required)
+- Integrated Time, Reminder & Interactive Visual Display
+- Audible Alert Capability
+- Compact, Safe & Serviceable Protective Enclosure
 
 ---
 
 ## 4. Identifying Client's Objectives
 
-1. Smart Operation
-2. Versatile Lighting
+1. Smart & Interactive Operation
+2. Versatile & Focused Illumination
 3. Energy Efficiency
-4. Enhanced Comfort
-5. Modern Aesthetics
-6. User Safety
+4. Enhanced User Comfort
+5. Friendly Modern Aesthetics
+6. Electrical, Thermal & Mechanical Safety
 7. Cost Efficiency
-8. Improved Mobility
+8. Compact & Portable Form Factor
 
 ---
 
@@ -81,40 +82,39 @@ A lighting-product manufacturer requires a compact smart lamp with controlled me
 
 ### PD-1 (OBJECTIVES)
 
-Design a smart lamp that achieves smart operation, versatile lighting, energy efficiency, enhanced comfort, modern aesthetics, user safety, cost efficiency and improved mobility. The design should provide convenient operation and reliable illumination while adapting to different user needs and study activities.
+Design a mechanized smart lamp that achieves smart and interactive operation, versatile and focused illumination, energy efficiency, enhanced user comfort, friendly modern aesthetics, electrical, thermal, and mechanical safety, cost efficiency, and a compact, portable form factor. The design should provide convenient local operation, reliable task lighting, and integrated study-assistance features while adapting smoothly to diverse user needs and study activities.
 
 ---
 
 ## 6. Identifying Constraints
 
-1. **Overall Dimensions:** Maximum 305 mm per side.
+1. **Overall Dimensions:** Maximum 305 mm per side (12 × 12 × 12 inches).
 2. **Project Budget:** Strictly below ₹7,000.
-3. **Operating Duration:** Minimum 6 hours.
-4. **Installation Time:** Maximum 2 minutes.
-5. **Base Footprint:** Maximum 200 mm diameter.
-6. **Lighting Coverage:** Up to 1 metre.
-7. **Power Consumption:** Below 12 W.
-8. **Maintenance Cost:** Below 5% annually.
-9. **Warranty Period:** Minimum 1 year target.
+3. **Power Requirements:** Safe low-voltage DC operation (≤ 12 V DC) with total power consumption below 60 W.
+4. **Connectivity:** Local standalone operation with no internet connection required.
+5. **Setup Time:** Maximum 2 minutes.
+6. **Base Footprint:** Maximum 200 mm width/diameter.
+7. **Lighting Coverage:** Effective illumination up to 1 metre across a study surface.
+8. **Maintenance Cost:** Below 5% of total cost annually.
+9. **Warranty Period:** Minimum 1-year target.
 10. **Structural Stability:** Withstand 15 N horizontal force without tipping.
 
 ### PD-2 (OBJECTIVES & CONSTRAINTS)
 
-Design a smart lamp that achieves smart operation, versatile lighting, energy efficiency, enhanced comfort, modern aesthetics, user safety, cost efficiency and improved mobility. It must fit within 305 mm per side, cost below ₹7,000, operate for at least six hours, consume below 12 W, install within two minutes, have a base diameter within 200 mm and withstand a 15 N horizontal force without tipping.
+Design a mechanized smart lamp that achieves smart and interactive operation, versatile and focused illumination, energy efficiency, enhanced user comfort, friendly modern aesthetics, electrical, thermal, and mechanical safety, cost efficiency, and a compact, portable form factor. It must fit within 305 mm per side with a base footprint within 200 mm, cost strictly below ₹7,000, operate locally without internet access on safe low-voltage DC power (≤ 12 V DC) consuming below 60 W, illuminate study surfaces up to 1 metre, set up within 2 minutes, keep annual maintenance below 5% with a minimum 1-year target warranty, and withstand a 15 N horizontal force without tipping.
 
 ---
 
 ## 7. Establishing Functions
 
-1. Regulate Illumination
-2. Detect Proximity
-3. Direct Light
-4. Enable Movement
-5. Provide Stability
-6. Protect Assembly
+1. Provide & Control Illumination
+2. Direct Light
+3. Detect Motion & Proximity
+4. Display Time & Interactive Information
+5. Emit Audible Alerts
+6. Accept Local Wireless & Manual Input
+7. Provide Stability & Protect Assembly
 
 ### PD-3 (OBJECTIVES, CONSTRAINTS & FUNCTIONS)
 
-Design a smart lamp that achieves smart operation, versatile lighting, energy efficiency, enhanced comfort, modern aesthetics, user safety, cost efficiency and improved mobility. It must regulate illumination, detect proximity, direct light, enable movement, provide stability and protect the assembly while fitting within 305 mm per side, costing below ₹7,000, operating for at least six hours, consuming below 12 W, installing within two minutes, maintaining a base diameter within 200 mm and withstanding a 15 N horizontal force without tipping.
-
----
+Design a mechanized smart lamp that achieves smart and interactive operation, versatile and focused illumination, energy efficiency, enhanced user comfort, friendly modern aesthetics, electrical, thermal, and mechanical safety, cost efficiency, and a compact, portable form factor. It must provide and control illumination, direct light, detect motion and proximity, display time and interactive information, emit audible alerts, accept local wireless and manual input, and provide stability while protecting the assembly—all while fitting within 305 mm per side with a base footprint within 200 mm, costing strictly below ₹7,000, operating locally without internet access on safe low-voltage DC power (≤ 12 V DC) below 60 W, illuminating study surfaces up to 1 metre, setting up within 2 minutes, maintaining annual upkeep below 5% with a 1-year warranty target, and withstanding a 15 N horizontal force without tipping.

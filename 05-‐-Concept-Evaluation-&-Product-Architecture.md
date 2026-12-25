@@ -71,7 +71,7 @@
 
 ## Selected Design
 
-<img width="1280" height="794" alt="Gemini_Generated_Image_757eb74acd346114" src="https://github.com/user-attachments/assets/5afc0994-b028-493c-80cf-4cb220189aaf" />
+<img width="2000" height="1200" alt="20261118_135932" src="https://github.com/user-attachments/assets/852c407f-e1f1-4d71-b99d-afa776f156e6" />
 
 
 1. Presence & Proximity Sensing : IR Sensor (3-Pin IR Obstacle / Proximity Module)
@@ -101,9 +101,7 @@
 
 ## Function Clustering
 
-<img width="1800" height="1000" alt="Smart Lamp Functional Clustering" src="https://github.com/user-attachments/assets/d81b1edd-0487-46aa-8fd4-0e91703f8ad5" />
-
-
+<img width="1280" height="794" alt="Gemini_Generated_Image_757eb74acd346114" src="https://github.com/user-attachments/assets/ddb319a5-8b72-4cfe-9c3f-2b3880166b1a" />
 
 
 ## Interaction Between Subsystems :
